@@ -110,7 +110,7 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
 <div class="beach-wave"></div>
-<footer class="beach-footer"><div class="footer-inner"><div><div class="footer-brand">LUX DUBAI PARTS</div><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div></footer>
+<footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div></footer>
 <div class="modal" id="itemModal" onclick="if(event.target===this)closeModal()"><div class="modal-box" id="modalContent"></div></div>
 <script src="catalog_data.js"></script><script>
 let lang='ru',limit=48;const DATA=window.CATALOG_DATA||[],WA=String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47);
