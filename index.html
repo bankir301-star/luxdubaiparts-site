@@ -92,7 +92,7 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
-<header><div class="nav"><a href="#" class="logo">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
+<header><div class="nav"><a href="./" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
 <section class="hero"><div class="hero-wrap"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div><div class="brand-grid"><div class="b-tile" onclick="pickBrand('Ferrari')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/ferrari.png" alt="Ferrari" loading="lazy" /><span>Ferrari</span></div><div class="b-tile" onclick="pickBrand('Lamborghini')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/lamborghini.png" alt="Lamborghini" loading="lazy" /><span>Lamborghini</span></div><div class="b-tile" onclick="pickBrand('Mercedes-Benz')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/mercedes-benz.png" alt="Mercedes-Benz" loading="lazy" /><span>Mercedes-Benz</span></div><div class="b-tile" onclick="pickBrand('Porsche')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/porsche.png" alt="Porsche" loading="lazy" /><span>Porsche</span></div><div class="b-tile" onclick="pickBrand('McLaren')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/mclaren.png" alt="McLaren" loading="lazy" /><span>McLaren</span></div><div class="b-tile" onclick="pickBrand('Rolls-Royce')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/rolls-royce.png" alt="Rolls-Royce" loading="lazy" /><span>Rolls-Royce</span></div><div class="b-tile" onclick="pickBrand('Bentley')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bentley.png" alt="Bentley" loading="lazy" /><span>Bentley</span></div><div class="b-tile" onclick="pickBrand('Aston Martin')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/aston-martin.png" alt="Aston Martin" loading="lazy" /><span>Aston Martin</span></div><div class="b-tile" onclick="pickBrand('Land Rover')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/land-rover.png" alt="Land Rover" loading="lazy" /><span>Land Rover</span></div><div class="b-tile" onclick="pickBrand('Maserati')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/maserati.png" alt="Maserati" loading="lazy" /><span>Maserati</span></div><div class="b-tile" onclick="pickBrand('BMW')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/bmw.png" alt="BMW" loading="lazy" /><span>BMW</span></div><div class="b-tile" onclick="pickBrand('Audi')"><img src="https://://githubusercontent.com/filippofilip95/car-logos-dataset/master/logos/optimized/audi.png" alt="Audi" loading="lazy" /><span>Audi</span></div></div></div></section>
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
@@ -234,6 +234,24 @@ window.pickBrand = function(b) {
   if (typeof resetAndRender === 'function') resetAndRender();
   var grid = document.getElementById('catalogGrid');
   if (grid) grid.scrollIntoView({behavior: 'smooth'});
+};
+</script>
+
+
+<script>
+window.goHome = function(e) {
+  if (e) e.preventDefault();
+  var s = document.getElementById('searchInput');
+  var b = document.getElementById('brandSelect');
+  var c = document.getElementById('catSelect');
+  if (s) s.value = '';
+  if (b) b.selectedIndex = 0;
+  if (c) c.selectedIndex = 0;
+  if (typeof resetAndRender === 'function') resetAndRender();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  if (window.history && window.history.replaceState) {
+    window.history.replaceState(null, '', window.location.pathname);
+  }
 };
 </script>
 
