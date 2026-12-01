@@ -1,54 +1,63 @@
 <!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>LUX DUBAI PARTS</title><style>
-:root{--bg:#0b0d10;--card:#14181f;--border:#252c37;--gold:#d4af37;--text:#f3f4f6;--muted:#9ca3af}
+:root{--sand:#f7f3eb;--sand-dark:#ebe3d3;--border:#dfd5c2;--sea:#0d4f5c;--sea-light:#167282;--gold:#c59b5f;--text:#1c2529;--muted:#5b676d}
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
-body{background:var(--bg);color:var(--text)}
-header{background:#0f1319;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;padding:14px 20px}
+body{background:var(--sand);color:var(--text)}
+.uae-flag{display:grid;grid-template-columns:18% 1fr;height:5px;width:100%}
+.uae-red{background:#ef3340}.uae-stripes{display:grid;grid-template-rows:1fr 1fr 1fr}
+.uae-green{background:#009739}.uae-white{background:#ffffff}.uae-black{background:#000000}
+header{background:#ffffff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;padding:12px 20px;box-shadow:0 2px 10px rgba(13,79,92,.06)}
 .nav{max-width:1360px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-size:22px;font-weight:800;letter-spacing:1.5px;color:var(--gold);text-decoration:none}
-.logo span{color:#fff;font-weight:400}
-.contacts{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+.logo{font-size:22px;font-weight:800;letter-spacing:1.2px;color:var(--sea);text-decoration:none}
+.logo span{color:var(--gold);font-weight:700}
+.contacts{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;font-weight:500}
 .contacts a{color:var(--text);text-decoration:none}
-.lang-btn{background:var(--gold);color:#000;border:none;padding:7px 14px;border-radius:6px;font-weight:700;cursor:pointer}
-.hero{max-width:1360px;margin:20px auto;padding:24px;background:#13171f;border:1px solid var(--border);border-radius:12px}
-.hero h1{font-size:26px;margin-bottom:8px}
-.hero p{color:var(--muted);margin-bottom:14px}
+.contacts a:hover{color:var(--sea)}
+.lang-btn{background:var(--sea);color:#fff;border:none;padding:8px 15px;border-radius:8px;font-weight:700;cursor:pointer}
+.hero{max-width:1360px;margin:20px auto;border-radius:16px;overflow:hidden;background:linear-gradient(105deg,#0b3d47 0%,#135a68 55%,rgba(19,90,104,.85) 100%),url('https://unsplash.com') center/cover no-repeat;color:#fff;padding:36px 28px;box-shadow:0 10px 28px rgba(13,79,92,.15)}
+.hero-inner{max-width:680px}
+.hero h1{font-size:30px;line-height:1.2;margin-bottom:10px}
+.hero p{color:#e2eef0;font-size:16px;margin-bottom:16px}
 .badges{display:flex;flex-wrap:wrap;gap:8px}
-.badge{background:#1d232d;border:1px solid var(--border);padding:5px 11px;border-radius:16px;font-size:13px}
+.badge{background:rgba(255,255,255,.15);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:20px;font-size:13px;color:#fff}
 .controls{max-width:1360px;margin:0 auto 18px;padding:0 20px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
-@media(max-width:768px){.controls{grid-template-columns:1fr}}
-input,select{background:var(--card);border:1px solid var(--border);color:#fff;padding:11px;border-radius:8px;font-size:15px}
-.grid{max-width:1360px;margin:0 auto;padding:0 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;height:210px;object-fit:cover;background:#1c212b;cursor:pointer}
-.card-body{padding:14px;display:flex;flex-direction:column;flex:1}
-.meta{display:flex;justify-content:space-between;font-size:12px;color:var(--gold);margin-bottom:6px}
-.title{font-size:15px;font-weight:600;margin-bottom:8px;flex:1}
-.price{font-size:19px;font-weight:800;margin-bottom:10px}
-.btn-wa{display:block;text-align:center;background:#25d366;color:#000;font-weight:700;padding:9px;border-radius:8px;text-decoration:none}
-.pager{text-align:center;padding-bottom:40px}
-.pager button{background:var(--card);color:#fff;border:1px solid var(--border);padding:10px 22px;border-radius:8px;cursor:pointer}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:100;align-items:center;justify-content:center;padding:16px}
-.modal-box{background:var(--card);border:1px solid var(--border);max-width:820px;width:100%;border-radius:12px;padding:18px;max-height:90vh;overflow-y:auto}
+@media(max-width:768px){.controls{grid-template-columns:1fr}.hero h1{font-size:24px}}
+input,select{background:#fff;border:1px solid var(--border);color:var(--text);padding:12px 14px;border-radius:10px;font-size:15px;outline:none}
+input:focus,select:focus{border-color:var(--sea)}
+.grid{max-width:1360px;margin:0 auto;padding:0 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.2s;box-shadow:0 4px 12px rgba(0,0,0,.03)}
+.card:hover{border-color:var(--sea-light);transform:translateY(-3px);box-shadow:0 10px 22px rgba(13,79,92,.1)}
+.card img{width:100%;height:210px;object-fit:cover;background:var(--sand-dark);cursor:pointer}
+.card-body{padding:15px;display:flex;flex-direction:column;flex:1}
+.meta{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--sea);margin-bottom:6px;text-transform:uppercase}
+.title{font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px;flex:1}
+.price{font-size:20px;font-weight:800;color:var(--sea);margin-bottom:12px}
+.btn-wa{display:block;text-align:center;background:#1f9d55;color:#fff;font-weight:700;padding:10px;border-radius:9px;text-decoration:none;transition:.2s}
+.btn-wa:hover{background:#188246}
+.pager{text-align:center;padding-bottom:44px}
+.pager button{background:var(--sea);color:#fff;border:none;padding:11px 26px;border-radius:10px;cursor:pointer;font-size:15px;font-weight:600}
+.modal{display:none;position:fixed;inset:0;background:rgba(12,35,40,.8);z-index:100;align-items:center;justify-content:center;padding:16px}
+.modal-box{background:#fff;border:1px solid var(--border);max-width:820px;width:100%;border-radius:14px;padding:20px;max-height:90vh;overflow-y:auto}
 .modal-imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:12px 0}
-.modal-imgs img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.modal-imgs img{width:100%;height:140px;object-fit:cover;border-radius:8px}
 </style></head><body>
+<div class="uae-flag"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
 <header><div class="nav"><a href="#" class="logo">LUX DUBAI <span>PARTS</span></a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
-<section class="hero"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></section>
+<section class="hero"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div></section>
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
 <div class="modal" id="itemModal" onclick="if(event.target===this)closeModal()"><div class="modal-box" id="modalContent"></div></div>
 <script src="catalog_data.js"></script><script>
-let lang='ru',limit=48;const DATA=window.CATALOG_DATA||[],WA='https://wa.me/';
+let lang='ru',limit=48;const DATA=window.CATALOG_DATA||[],WA=String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47);
 const I18N={
-ru:{btn:'EN / USD',contacts:'<a href="tel:+74952970987">+7 495 297-09-87 (Москва)</a> <a href="'+WA+'79990592544" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="'+WA+'971553733867" target="_blank">Дубай: +971 55 373 38 67</a>',title:'Оригинальные люксовые автозапчасти из ОАЭ',sub:'Прямые поставки двигателей, дисков, оптики и кузовных деталей для Mercedes-Benz, AMG, Ferrari, Lamborghini, McLaren, Porsche и Land Rover.',badges:['Поставка из Дубая','ТК NSC CARGO','Оплата через гарант','Фото и видео по запросу'],search:'Поиск по детали, марке или OEM...',allB:'Все марки',allC:'Все категории',ord:'Заказать в WhatsApp',more:'Показать ещё',ph:'79990592544',msg:x=>'Здравствуйте! Интересует с luxdubaiparts.com: '+x.t_ru+(x.oem?' (OEM: '+x.oem+')':'')+' — '+x.rub.toLocaleString('ru-RU')+' руб.'},
-en:{btn:'RU / RUB',contacts:'<a href="tel:+971553733867">+971 55 373 38 67 (Dubai)</a> <a href="'+WA+'971553733867" target="_blank">WhatsApp UAE: +971 55 373 38 67</a> <a href="'+WA+'79990592544" target="_blank">Russia: +7 999 059-25-44</a>',title:'Genuine Luxury & Supercar Auto Parts from Dubai, UAE',sub:'Direct worldwide supply of OEM engines, forged wheels, headlights and body parts for Mercedes-Benz, AMG, Ferrari, Lamborghini, McLaren, Porsche and Land Rover.',badges:['Direct from Dubai UAE','Worldwide & NSC CARGO','Escrow Payment','Live Photo & Video'],search:'Search part, brand or OEM...',allB:'All Brands',allC:'All Categories',ord:'Order via WhatsApp',more:'Load More',ph:'971553733867',msg:x=>'Hello! Interested in part from luxdubaiparts.com: '+x.t_en+(x.oem?' (OEM: '+x.oem+')':'')+' — $'+x.usd.toLocaleString('en-US')}
+ru:{btn:'EN / USD',contacts:'<a href="tel:+74952970987">+7 495 297-09-87</a> <a href="'+WA+'79990592544" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="'+WA+'971553733867" target="_blank">Дубай: +971 55 373 38 67</a>',title:'Оригинальные запчасти для суперкаров из Дубая',sub:'Прямые поставки без посредников: двигатели, кованые диски, оптика и кузовные детали для Ferrari, Lamborghini, Mercedes-AMG, Porsche и Land Rover.',badges:['Склад в Дубае (ОАЭ)','Доставка ТК NSC CARGO','Оплата через гарант','Фото и видео перед отправкой'],search:'Поиск по детали, марке или OEM...',allB:'Все марки',allC:'Все категории',ord:'Заказать в WhatsApp',more:'Показать ещё',ph:'79990592544',msg:x=>'Здравствуйте! Интересует с luxdubaiparts.com: '+x.t_ru+(x.oem?' (OEM: '+x.oem+')':'')+' — '+x.rub.toLocaleString('ru-RU')+' руб.'},
+en:{btn:'RU / RUB',contacts:'<a href="tel:+971553733867">+971 55 373 38 67</a> <a href="'+WA+'971553733867" target="_blank">WhatsApp UAE: +971 55 373 38 67</a> <a href="'+WA+'79990592544" target="_blank">Russia: +7 999 059-25-44</a>',title:'Genuine Luxury & Supercar Parts from Dubai',sub:'Direct supply of OEM engines, forged wheels, lighting and body parts for Ferrari, Lamborghini, Mercedes-AMG, Porsche and Land Rover.',badges:['Dubai UAE Stock','Worldwide & NSC CARGO','Escrow Safe Payment','Live Video Inspection'],search:'Search part, brand or OEM...',allB:'All Brands',allC:'All Categories',ord:'Order via WhatsApp',more:'Load More',ph:'971553733867',msg:x=>'Hello! Interested in part from luxdubaiparts.com: '+x.t_en+(x.oem?' (OEM: '+x.oem+')':'')+' — $'+x.usd.toLocaleString('en-US')}
 };
 function initF(){const t=I18N[lang],b=Array.from(new Set(DATA.map(x=>x.brand))).sort(),c=Array.from(new Set(DATA.map(x=>lang==='ru'?x.cat_ru:x.cat_en))).sort();document.getElementById('brandSelect').innerHTML='<option value="">'+t.allB+'</option>'+b.map(v=>'<option value="'+v+'">'+v+'</option>').join('');document.getElementById('catSelect').innerHTML='<option value="">'+t.allC+'</option>'+c.map(v=>'<option value="'+v+'">'+v+'</option>').join('')}
 function toggleLang(){lang=lang==='ru'?'en':'ru';initF();render()}
 function resetAndRender(){limit=48;render()}
 function loadMore(){limit+=48;render()}
 function render(){const t=I18N[lang];document.getElementById('langBtn').textContent=t.btn;document.getElementById('topContacts').innerHTML=t.contacts;document.getElementById('heroTitle').textContent=t.title;document.getElementById('heroSub').textContent=t.sub;document.getElementById('heroBadges').innerHTML=t.badges.map(b=>'<span class="badge">'+b+'</span>').join('');document.getElementById('searchInput').placeholder=t.search;document.getElementById('loadMoreBtn').textContent=t.more;const q=document.getElementById('searchInput').value.toLowerCase().trim(),br=document.getElementById('brandSelect').value,ct=document.getElementById('catSelect').value;const fl=DATA.filter(x=>(!br||x.brand===br)&&(!ct||(lang==='ru'?x.cat_ru:x.cat_en)===ct)&&(!q||(x.t_ru+' '+x.t_en+' '+x.brand+' '+x.oem).toLowerCase().includes(q)));document.getElementById('catalogGrid').innerHTML=fl.slice(0,limit).map(x=>{const tt=lang==='ru'?x.t_ru:x.t_en,pr=lang==='ru'?x.rub.toLocaleString('ru-RU')+' ₽':'$'+x.usd.toLocaleString('en-US'),lk=WA+t.ph+'?text='+encodeURIComponent(t.msg(x));return '<div class="card"><img src="'+x.imgs.at(0)+'" loading="lazy" onclick="openM('+x.id+')"/><div class="card-body"><div class="meta"><span>'+x.brand+'</span><span>'+(lang==='ru'?x.cond_ru:x.cond_en)+'</span></div><div class="title">'+tt+(x.oem?' (OEM: '+x.oem+')':'')+'</div><div class="price">'+pr+'</div><a class="btn-wa" href="'+lk+'" target="_blank">'+t.ord+'</a></div></div>'}).join('');document.getElementById('loadMoreBtn').style.display=fl.length>limit?'inline-block':'none'}
-function openM(id){const x=DATA.find(v=>v.id===id);if(!x)return;const t=I18N[lang],tt=lang==='ru'?x.t_ru:x.t_en,pr=lang==='ru'?x.rub.toLocaleString('ru-RU')+' ₽':'$'+x.usd.toLocaleString('en-US'),lk=WA+t.ph+'?text='+encodeURIComponent(t.msg(x));document.getElementById('modalContent').innerHTML='<button style="float:right;background:none;border:none;color:#fff;font-size:22px;cursor:pointer" onclick="closeModal()">×</button><h2>'+tt+'</h2><div class="modal-imgs">'+x.imgs.map(u=>'<img src="'+u+'"/>').join('')+'</div><div class="price">'+pr+'</div><a class="btn-wa" href="'+lk+'" target="_blank">'+t.ord+'</a>';document.getElementById('itemModal').style.display='flex'}
+function openM(id){const x=DATA.find(v=>v.id===id);if(!x)return;const t=I18N[lang],tt=lang==='ru'?x.t_ru:x.t_en,pr=lang==='ru'?x.rub.toLocaleString('ru-RU')+' ₽':'$'+x.usd.toLocaleString('en-US'),lk=WA+t.ph+'?text='+encodeURIComponent(t.msg(x));document.getElementById('modalContent').innerHTML='<button style="float:right;background:none;border:none;color:#1c2529;font-size:24px;cursor:pointer" onclick="closeModal()">×</button><h2 style="color:#0d4f5c">'+tt+'</h2><div class="modal-imgs">'+x.imgs.map(u=>'<img src="'+u+'"/>').join('')+'</div><div class="price">'+pr+'</div><a class="btn-wa" href="'+lk+'" target="_blank">'+t.ord+'</a>';document.getElementById('itemModal').style.display='flex'}
 function closeModal(){document.getElementById('itemModal').style.display='none'}
 initF();render();
 </script></body></html>
