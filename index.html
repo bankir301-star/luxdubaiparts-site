@@ -85,21 +85,27 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 @media(max-width:960px){.hero-wrap{grid-template-columns:1fr}}
 .brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
 @media(max-width:520px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.b-tile{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:11px 4px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.25s;color:#fff;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.22)}
-.b-tile:hover{border-color:#ffd700;transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.35)}
-.b-tile:nth-child(1){background:linear-gradient(145deg,#3d0e13,#1f070a)}
-.b-tile:nth-child(2),.b-tile:nth-child(4){background:linear-gradient(145deg,#20232a,#111317)}
-.b-tile:nth-child(3),.b-tile:nth-child(6),.b-tile:nth-child(12){background:linear-gradient(145deg,#12263d,#091421)}
-.b-tile:nth-child(5){background:linear-gradient(145deg,#361b09,#1c0e04)}
-.b-tile:nth-child(7),.b-tile:nth-child(8),.b-tile:nth-child(9){background:linear-gradient(145deg,#0e3023,#071a13)}
-.b-tile:nth-child(10),.b-tile:nth-child(11){background:linear-gradient(145deg,#0f2d4a,#081829)}
-.b-tile img{width:36px;height:36px;object-fit:contain;display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45))}
-.b-tile span{font-size:11px;font-weight:700;letter-spacing:.4px;color:#f3f4f6}
+.b-tile{border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:11px 4px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.25s;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+.b-tile:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.35);filter:brightness(1.06)}
+.b-tile img{width:36px;height:36px;object-fit:contain;display:block}
+.b-tile span{font-size:11px;font-weight:800;letter-spacing:.3px}
+.b-tile:nth-child(1){background:linear-gradient(145deg,#e10600,#a80000);color:#fff}
+.b-tile:nth-child(2){background:linear-gradient(145deg,#a3e635,#65a30d);color:#111827}
+.b-tile:nth-child(3){background:linear-gradient(145deg,#12263d,#091421);color:#fff}
+.b-tile:nth-child(4){background:linear-gradient(145deg,#b0b7c3,#7b8391);color:#111827}
+.b-tile:nth-child(5){background:linear-gradient(145deg,#d95f18,#9a3412);color:#fff}
+.b-tile:nth-child(6){background:linear-gradient(145deg,#60a5fa,#2563eb);color:#fff}
+.b-tile:nth-child(7){background:linear-gradient(145deg,#ffffff,#e5e7eb);color:#111827}
+.b-tile:nth-child(8){background:linear-gradient(145deg,#065f46,#022c22);color:#fff}
+.b-tile:nth-child(9){background:linear-gradient(145deg,#facc15,#ca8a04);color:#111827}
+.b-tile:nth-child(10){background:linear-gradient(145deg,#9f1239,#680923);color:#fff}
+.b-tile:nth-child(11){background:linear-gradient(145deg,#374151,#1f2937);color:#fff}
+.b-tile:nth-child(12){background:linear-gradient(145deg,#1d4ed8,#1e3a8a);color:#fff}
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
 <header><div class="nav"><a href="./" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
-<section class="hero"><div class="hero-wrap"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div><div class="brand-grid"><div class="b-tile" onclick="pickBrand('Ferrari')"><img src="logos/ferrari.svg" alt="Ferrari" /><span>Ferrari</span></div><div class="b-tile" onclick="pickBrand('Lamborghini')"><img src="logos/lamborghini.svg" alt="Lamborghini" /><span>Lamborghini</span></div><div class="b-tile" onclick="pickBrand('Mercedes-Benz')"><img src="logos/mercedes.svg?v=2" alt="Mercedes-Benz" /><span>Mercedes-Benz</span></div><div class="b-tile" onclick="pickBrand('Porsche')"><img src="logos/porsche.svg" alt="Porsche" /><span>Porsche</span></div><div class="b-tile" onclick="pickBrand('McLaren')"><img src="logos/mclaren.svg" alt="McLaren" /><span>McLaren</span></div><div class="b-tile" onclick="pickBrand('Rolls-Royce')"><img src="logos/rollsroyce.svg" alt="Rolls-Royce" /><span>Rolls-Royce</span></div><div class="b-tile" onclick="pickBrand('Bentley')"><img src="logos/bentley.svg" alt="Bentley" /><span>Bentley</span></div><div class="b-tile" onclick="pickBrand('Aston Martin')"><img src="logos/astonmartin.svg" alt="Aston Martin" /><span>Aston Martin</span></div><div class="b-tile" onclick="pickBrand('Land Rover')"><img src="logos/landrover.svg?v=2" alt="Land Rover" /><span>Land Rover</span></div><div class="b-tile" onclick="pickBrand('Maserati')"><img src="logos/maserati.svg" alt="Maserati" /><span>Maserati</span></div><div class="b-tile" onclick="pickBrand('BMW')"><img src="logos/bmw.svg" alt="BMW" /><span>BMW</span></div><div class="b-tile" onclick="pickBrand('Audi')"><img src="logos/audi.svg" alt="Audi" /><span>Audi</span></div></div></div></section>
+<section class="hero"><div class="hero-wrap"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div><div class="brand-grid"><div class="b-tile" onclick="pickBrand('Ferrari')"><img src="logos/ferrari.svg" alt="Ferrari" /><span>Ferrari</span></div><div class="b-tile" onclick="pickBrand('Lamborghini')"><img src="logos/lamborghini.svg?v=3" alt="Lamborghini" /><span>Lamborghini</span></div><div class="b-tile" onclick="pickBrand('Mercedes-Benz')"><img src="logos/mercedes.svg?v=2" alt="Mercedes-Benz" /><span>Mercedes-Benz</span></div><div class="b-tile" onclick="pickBrand('Porsche')"><img src="logos/porsche.svg?v=3" alt="Porsche" /><span>Porsche</span></div><div class="b-tile" onclick="pickBrand('McLaren')"><img src="logos/mclaren.svg" alt="McLaren" /><span>McLaren</span></div><div class="b-tile" onclick="pickBrand('Rolls-Royce')"><img src="logos/rollsroyce.svg" alt="Rolls-Royce" /><span>Rolls-Royce</span></div><div class="b-tile" onclick="pickBrand('Bentley')"><img src="logos/bentley.svg?v=3" alt="Bentley" /><span>Bentley</span></div><div class="b-tile" onclick="pickBrand('Aston Martin')"><img src="logos/astonmartin.svg" alt="Aston Martin" /><span>Aston Martin</span></div><div class="b-tile" onclick="pickBrand('Land Rover')"><img src="logos/landrover.svg?v=2" alt="Land Rover" /><span>Land Rover</span></div><div class="b-tile" onclick="pickBrand('Maserati')"><img src="logos/maserati.svg" alt="Maserati" /><span>Maserati</span></div><div class="b-tile" onclick="pickBrand('BMW')"><img src="logos/bmw.svg?v=3" alt="BMW" /><span>BMW</span></div><div class="b-tile" onclick="pickBrand('Audi')"><img src="logos/audi.svg" alt="Audi" /><span>Audi</span></div></div></div></section>
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
 <div class="beach-wave"></div>
