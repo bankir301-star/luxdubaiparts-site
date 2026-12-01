@@ -85,10 +85,16 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 @media(max-width:960px){.hero-wrap{grid-template-columns:1fr}}
 .brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
 @media(max-width:520px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.b-tile{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 4px;min-height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.2s;color:#fff;text-align:center}
-.b-tile:hover{background:rgba(255,255,255,.25);border-color:#d4af37;transform:translateY(-2px)}
-.b-tile img{width:34px;height:34px;object-fit:contain;display:block}
-.b-tile span{font-size:11px;font-weight:700;line-height:1.1;white-space:nowrap}
+.b-tile{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:11px 4px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.25s;color:#fff;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+.b-tile:hover{border-color:#ffd700;transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.b-tile:nth-child(1){background:linear-gradient(145deg,#3d0e13,#1f070a)}
+.b-tile:nth-child(2),.b-tile:nth-child(4){background:linear-gradient(145deg,#20232a,#111317)}
+.b-tile:nth-child(3),.b-tile:nth-child(6),.b-tile:nth-child(12){background:linear-gradient(145deg,#12263d,#091421)}
+.b-tile:nth-child(5){background:linear-gradient(145deg,#361b09,#1c0e04)}
+.b-tile:nth-child(7),.b-tile:nth-child(8),.b-tile:nth-child(9){background:linear-gradient(145deg,#0e3023,#071a13)}
+.b-tile:nth-child(10),.b-tile:nth-child(11){background:linear-gradient(145deg,#0f2d4a,#081829)}
+.b-tile img{width:36px;height:36px;object-fit:contain;display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45))}
+.b-tile span{font-size:11px;font-weight:700;letter-spacing:.4px;color:#f3f4f6}
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
