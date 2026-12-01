@@ -130,4 +130,85 @@ setInterval(function(){
 }, 400);
 </script>
 
+
+<script>
+window.ORDER_MAP = new Map();
+window.addCart = function(id, btnEl) {
+  var cur = window.ORDER_MAP.get(id) || 0;
+  window.ORDER_MAP.set(id, cur + 1);
+  window.updateFab();
+  if (btnEl) {
+    var oldTxt = btnEl.textContent;
+    btnEl.textContent = (typeof lang !== 'undefined' && lang === 'en') ? '✓ Added' : '✓ Добавлено';
+    btnEl.style.background = '#1f9d55';
+    setTimeout(function() {
+      btnEl.textContent = (typeof lang !== 'undefined' && lang === 'en') ? '+ Cart' : '+ В заказ';
+      btnEl.style.background = '';
+    }, 800);
+  }
+};
+window.chgQty = function(id, d) {
+  var cur = (window.ORDER_MAP.get(id) || 0) + d;
+  if (cur <= 0) window.ORDER_MAP.delete(id);
+  else window.ORDER_MAP.set(id, cur);
+  window.updateFab();
+  window.openCart();
+};
+window.updateFab = function() {
+  var n = 0;
+  window.ORDER_MAP.forEach(function(q) { n += q; });
+  var el = document.getElementById('cartFab');
+  if (el) el.textContent = ((typeof lang !== 'undefined' && lang === 'en') ? '🛒 Cart (' : '🛒 Корзина (') + n + ')';
+};
+window.openCart = function() {
+  var isEn = (typeof lang !== 'undefined' && lang === 'en');
+  var sum = 0, rows = '', lines = [], idx = 0;
+  window.ORDER_MAP.forEach(function(q, id) {
+    var x = (window.CATALOG_DATA || []).find(function(v) { return v.id === id; });
+    if (!x) return;
+    idx++;
+    var pr = isEn ? x.usd * q : x.rub * q;
+    sum += pr;
+    var tt = isEn ? x.t_en : x.t_ru;
+    lines.push(idx + '. ' + tt + (x.oem ? ' [OEM: ' + x.oem + ']' : '') + ' x' + q);
+    var prTxt = isEn ? ('$' + pr.toLocaleString('en-US')) : (pr.toLocaleString('ru-RU') + ' ₽');
+    rows += '<div class="cart-item"><div><b>' + tt + '</b><br><small>' + prTxt + '</small></div><div><button class="qty-btn" onclick="chgQty(' + id + ',-1)">-</button> <b>' + q + '</b> <button class="qty-btn" onclick="chgQty(' + id + ',1)">+</button></div></div>';
+  });
+  var head = isEn ? 'Order Cart' : 'Оптовый / розничный заказ';
+  var tot = isEn ? ('Total: $' + sum.toLocaleString('en-US')) : ('Итого: ' + sum.toLocaleString('ru-RU') + ' ₽');
+  var emptyTxt = isEn ? 'Cart is empty' : 'Корзина пока пуста';
+  var txt = (isEn ? 'Hello! Order from luxdubaiparts.com:\n' : 'Здравствуйте! Заказ с luxdubaiparts.com:\n') + lines.join('\n') + '\n' + tot;
+  var ph = isEn ? '971553733867' : '79990592544';
+  var wUrl = 'https://wa.me/' + ph + '?text=' + encodeURIComponent(txt);
+  var tUrl = 'https://t.me/+79990592544?text=' + encodeURIComponent(txt);
+  var btns = idx ? '<h3 style="margin:14px 0">' + tot + '</h3><div class="btn-row"><a class="btn-wa" href="' + wUrl + '" target="_blank">WhatsApp</a><a class="btn-wa" style="background:#24A1DE" href="' + tUrl + '" target="_blank">Telegram</a></div>' : '';
+  document.getElementById('modalContent').innerHTML = '<button style="float:right;background:none;border:none;font-size:24px;cursor:pointer" onclick="closeModal()">×</button><h2 style="color:#0c5261">' + head + '</h2>' + (rows || '<p style="margin:16px 0">' + emptyTxt + '</p>') + btns;
+  document.getElementById('itemModal').style.display = 'flex';
+};
+setInterval(function() {
+  document.querySelectorAll('.card').forEach(function(card) {
+    var img = card.querySelector('img');
+    if (!img) return;
+    var oc = img.getAttribute('onclick') || '';
+    var id = parseInt(oc.replace('openM(', '').replace(')', ''), 10);
+    if (!id) return;
+    var btn = card.querySelector('.btn-cart');
+    if (!btn) {
+      var wa = card.querySelector('a.btn-wa');
+      if (!wa) return;
+      var row = document.createElement('div');
+      row.className = 'btn-row';
+      btn = document.createElement('button');
+      btn.className = 'btn-cart';
+      btn.textContent = (typeof lang !== 'undefined' && lang === 'en') ? '+ Cart' : '+ В заказ';
+      wa.parentNode.insertBefore(row, wa);
+      row.appendChild(wa);
+      row.appendChild(btn);
+    }
+    btn.onclick = function() { window.addCart(id, btn); };
+  });
+  window.updateFab();
+}, 400);
+</script>
+
 </body></html>
