@@ -1,6 +1,6 @@
-<svg xmlns="http://w3.org" viewBox="0 0 300 90">
-  <path d="M8 26 L112 32 L108 42 L18 37 Z M22 42 L110 46 L106 55 L32 51 Z M38 56 L108 59 L104 67 L48 64 Z" fill="#e5e7eb"/>
-  <path d="M292 26 L188 32 L192 42 L282 37 Z M278 42 L190 46 L194 55 L268 51 Z M262 56 L192 59 L196 67 L252 64 Z" fill="#e5e7eb"/>
-  <rect x="96" y="32" width="108" height="28" rx="5" fill="#004225" stroke="#e5e7eb" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90">
+  <path d="M6 25 L112 31 L108 42 L16 37 Z M20 42 L110 46 L106 56 L30 52 Z M36 57 L108 60 L104 68 L46 65 Z" fill="#ffffff"/>
+  <path d="M294 25 L188 31 L192 42 L284 37 Z M280 42 L190 46 L194 56 L270 52 Z M264 57 L192 60 L196 68 L254 65 Z" fill="#ffffff"/>
+  <rect x="94" y="31" width="112" height="30" rx="5" fill="#004225" stroke="#ffffff" stroke-width="2.5"/>
   <text x="150" y="50" fill="#ffffff" font-family="Arial,sans-serif" font-weight="800" font-size="11.5" text-anchor="middle" letter-spacing="1.2">ASTON MARTIN</text>
 </svg>
