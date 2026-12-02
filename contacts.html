@@ -176,10 +176,17 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   </div>
 </div>
 <script>
-function updCnt(){const n=document.getElementById('kName').value,m=document.getElementById('kMsg').value,ph=(typeof lang!=='undefined'&&lang==='en')?'971553733867':'79990592544',msg=encodeURIComponent('Запрос с сайта от '+n+': '+m);document.getElementById('waCntLink').href='https://wa.me;}function sendCnt(){updCnt();
-  const n=document.getElementById('kName').value, m=document.getElementById('kMsg').value;
-  window.open('https://wa.me?text='+encodeURIComponent('Запрос с сайта от '+n+': '+m),'_blank');
+function updCnt(){
+  const n = document.getElementById('kName').value;
+  const m = document.getElementById('kMsg').value;
+  const ru = (typeof lang === 'undefined' || lang === 'ru');
+  const ph = ru ? '79990592544' : '971553733867';
+  const txt = encodeURIComponent('Запрос с luxdubaiparts.com от ' + n + ': ' + m);
+  document.getElementById('waCntLink').href = 'https://whatsapp.com' + ph + '&text=' + txt;
+  document.getElementById('tgCntLink').href = 'https://t.me' + txt;
 }
+document.addEventListener('DOMContentLoaded', updCnt);
+['kName','kMsg'].forEach(id => document.getElementById(id).addEventListener('input', updCnt));
 </script>
 </main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">

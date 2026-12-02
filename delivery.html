@@ -184,17 +184,24 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   </div>
 </div>
 <script>
-function calcShip(){
-  const w = parseInt(document.getElementById('cType').value||15);
-  const usd = Math.round(w * 14);
-  document.getElementById('cRes').textContent = (lang==='ru'?'Ориентировочно: ~$':'Estimated: ~$') + usd + ' USD (5–9 days)';
-}
-function updDel(){const t=document.getElementById('cType').selectedOptions[0].text,c=document.getElementById('cCity').value,ph=(typeof lang!=='undefined'&&lang==='en')?'971553733867':'79990592544',msg=encodeURIComponent('Расчёт доставки luxdubaiparts.com: '+t+', город: '+c);document.getElementById('waDelLink').href='https://wa.me;}function sendCalc(){updDel();
+function updDel(){
   const t = document.getElementById('cType').selectedOptions[0].text;
   const c = document.getElementById('cCity').value;
-  const msg = encodeURIComponent('Здравствуйте! Нужен точный расчёт доставки с luxdubaiparts.com: ' + t + ', город: ' + c);
-  window.open('https://wa.me' + msg, '_blank');
+  const ru = (typeof lang === 'undefined' || lang === 'ru');
+  const ph = ru ? '79990592544' : '971553733867';
+  const txt = encodeURIComponent((ru ? 'Расчёт доставки luxdubaiparts.com: ' : 'Shipping quote luxdubaiparts.com: ') + t + ', ' + c);
+  document.getElementById('waDelLink').href = 'https://whatsapp.com' + ph + '&text=' + txt;
+  document.getElementById('tgDelLink').href = 'https://t.me' + txt;
 }
+function calcShip(){
+  const w = parseInt(document.getElementById('cType').value || 15);
+  const usd = Math.round(w * 14);
+  const ru = (typeof lang === 'undefined' || lang === 'ru');
+  document.getElementById('cRes').textContent = (ru ? 'Ориентировочно: ~$' : 'Estimated: ~$') + usd + ' USD (5-9 days)';
+  updDel();
+}
+document.addEventListener('DOMContentLoaded', updDel);
+document.getElementById('cCity').addEventListener('input', updDel);
 </script>
 </main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
