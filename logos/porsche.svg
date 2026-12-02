@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
-  <path d="M16 12 H104 V68 C104 104 60 130 60 130 C60 130 16 104 16 68 Z" fill="#d4af37" stroke="#111" stroke-width="4"/>
-  <rect x="24" y="20" width="72" height="14" fill="#111"/>
-  <text x="60" y="30" fill="#d4af37" font-family="Arial,sans-serif" font-weight="900" font-size="9.5" text-anchor="middle" letter-spacing="1.5">PORSCHE</text>
-  <path d="M32 42 C30 50 36 58 46 58 M38 40 L36 52 M44 41 L42 54" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <path d="M68 74 C66 82 72 90 82 90 M74 72 L72 84 M80 73 L78 86" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <rect x="62" y="38" width="32" height="6" fill="#c8102e"/><rect x="62" y="44" width="32" height="6" fill="#111"/><rect x="62" y="50" width="32" height="6" fill="#c8102e"/><rect x="62" y="56" width="32" height="6" fill="#111"/>
-  <rect x="26" y="70" width="32" height="6" fill="#c8102e"/><rect x="26" y="76" width="32" height="6" fill="#111"/><rect x="26" y="82" width="32" height="6" fill="#c8102e"/><rect x="26" y="88" width="32" height="6" fill="#111"/>
-  <path d="M46 50 H74 V74 C74 88 60 98 60 98 C60 98 46 88 46 74 Z" fill="#f5c542" stroke="#111" stroke-width="2.5"/>
-  <path d="M56 84 L55 72 L51 67 L56 60 L62 56 L66 60 L63 66 L67 73 L64 84 L61 84 L61 75 L58 75 L58 84 Z" fill="#111"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <path d="M12 8 H88 V58 C88 92 50 114 50 114 C50 114 12 92 12 58 Z" fill="#d4af37" stroke="#111" stroke-width="4"/>
+  <rect x="18" y="14" width="64" height="13" fill="#111"/>
+  <text x="50" y="24" fill="#e5c158" font-family="Arial,sans-serif" font-weight="900" font-size="8.5" text-anchor="middle" letter-spacing="1.2">PORSCHE</text>
+  <path d="M24 34 Q22 44 34 45 M30 33 L28 44 M36 34 L34 45" stroke="#111" stroke-width="2.5" fill="none"/>
+  <path d="M62 66 Q60 76 72 77 M68 65 L66 76 M74 66 L72 77" stroke="#111" stroke-width="2.5" fill="none"/>
+  <rect x="52" y="31" width="30" height="5" fill="#c8102e"/><rect x="52" y="36" width="30" height="5" fill="#111"/><rect x="52" y="41" width="30" height="5" fill="#c8102e"/><rect x="52" y="46" width="30" height="5" fill="#111"/>
+  <rect x="18" y="62" width="30" height="5" fill="#c8102e"/><rect x="18" y="67" width="30" height="5" fill="#111"/><rect x="18" y="72" width="30" height="5" fill="#c8102e"/><rect x="18" y="77" width="30" height="5" fill="#111"/>
+  <path d="M38 44 H62 V66 C62 78 50 86 50 86 C50 86 38 78 38 66 Z" fill="#facc15" stroke="#111" stroke-width="2.5"/>
+  <path d="M47 76 L46 65 L43 60 L48 53 L54 50 L56 54 L53 59 L56 66 L54 76 L51 76 L51 68 L49 68 L49 76 Z" fill="#111"/>
 </svg>

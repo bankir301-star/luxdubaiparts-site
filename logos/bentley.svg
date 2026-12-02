@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 95">
-  <path d="M8 22 L104 33 L98 44 L18 35 Z M20 41 L102 48 L96 58 L30 51 Z M36 57 L100 61 L95 70 L46 66 Z" fill="#1c2529"/>
-  <path d="M272 22 L176 33 L182 44 L262 35 Z M260 41 L178 48 L184 58 L250 51 Z M244 57 L180 61 L185 70 L234 66 Z" fill="#1c2529"/>
-  <ellipse cx="140" cy="48" rx="35" ry="29" fill="#1c2529" stroke="#9ca3af" stroke-width="4"/>
-  <text x="140" y="61" fill="#ffffff" font-family="Georgia,serif" font-weight="900" font-size="38" text-anchor="middle">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 85">
+  <path d="M4 18 L112 30 L106 39 L16 29 Z M18 35 L110 43 L104 51 L28 44 Z M34 50 L108 55 L103 63 L44 58 Z M52 63 L108 66 L104 72 L60 69 Z" fill="#111827"/>
+  <path d="M296 18 L188 30 L194 39 L284 29 Z M282 35 L190 43 L196 51 L272 44 Z M266 50 L192 55 L197 63 L256 58 Z M248 63 L192 66 L196 72 L240 69 Z" fill="#111827"/>
+  <ellipse cx="150" cy="45" rx="34" ry="28" fill="#111827" stroke="#9ca3af" stroke-width="4"/>
+  <text x="150" y="58" fill="#ffffff" font-family="Georgia,serif" font-weight="900" font-size="38" text-anchor="middle">B</text>
 </svg>
