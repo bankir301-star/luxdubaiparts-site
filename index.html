@@ -176,7 +176,7 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 </div>
 </footer><section style="max-width:1180px;margin:24px auto;padding:16px 20px;background:rgba(255,255,255,0.85);border-radius:14px;border:1px solid #cde6ec;"><div style="font-weight:700;font-size:14px;margin-bottom:8px;color:#0f242c;">Каталог по маркам (прямые страницы разделов):</div><a href="brand/aston-martin.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Aston Martin</a> <a href="brand/audi.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Audi</a> <a href="brand/bbs.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bbs</a> <a href="brand/bentley.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bentley</a> <a href="brand/bmw.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bmw</a> <a href="brand/ferrari.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Ferrari</a> <a href="brand/lamborghini.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Lamborghini</a> <a href="brand/land-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Land Rover</a> <a href="brand/maserati.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Maserati</a> <a href="brand/mclaren.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mclaren</a> <a href="brand/mercedes-benz.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mercedes Benz</a> <a href="brand/porsche.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Porsche</a> <a href="brand/range-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Range Rover</a> <a href="brand/rolls-royce.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Rolls Royce</a></section>
 <div class="modal" id="itemModal" onclick="if(event.target===this)closeModal()"><div class="modal-box" id="modalContent"></div></div>
-<script src="catalog_data.js"></script><script>
+<script src="catalog_data.js?v=1796242557"></script><script>
 let lang='ru',limit=48;const DATA=window.CATALOG_DATA||[],WA=String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47);
 const I18N={
 ru:{btn:'EN / USD',contacts:'<a href="tel:+74952970987">+7 495 297-09-87</a> <a href="'+WA+'79990592544" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="'+WA+'971553733867" target="_blank">Дубай: +971 55 373 38 67</a>',title:'Оригинальные запчасти для суперкаров из Дубая',sub:'Прямые поставки без посредников: двигатели, кованые диски, оптика и кузовные детали для Ferrari, Lamborghini, Mercedes-AMG, Porsche и Land Rover.',badges:['Склад в Дубае (ОАЭ)','Доставка ТК NSC CARGO','Оплата через гарант','Фото и видео перед отправкой'],footer:'Прямые поставки люксовых автозапчастей из ОАЭ по всему миру • Dubai, UAE',search:'Поиск по детали, марке или OEM...',allB:'Все марки',allC:'Все категории',ord:'Заказать в WhatsApp',more:'Показать ещё',ph:'79990592544',msg:x=>'Здравствуйте! Интересует с luxdubaiparts.com: '+x.t_ru+(x.oem?' (OEM: '+x.oem+')':'')+' — '+x.rub.toLocaleString('ru-RU')+' руб.'},
@@ -334,5 +334,31 @@ window.goHome = function(e) {
 
 
 
+
+
+<script>
+(function(){
+  const CM={"Автосвет":"Lighting","Двигатель":"Engine","Кузов":"Body Parts","Подвеска":"Suspension","Салон":"Interior","Трансмиссия и привод":"Transmission & Drivetrain","Электрооборудование":"Electronics","Колёса и шины":"Wheels & Tyres","Тормозная система":"Brakes"};
+  const TM=[[/Колёса в сборе/gi,"Complete Wheel Set"],[/Литые диски/gi,"Alloy Wheels"],[/Двигатель/gi,"Engine"],[/Турбина/gi,"Turbocharger"],[/Передний бампер/gi,"Front Bumper"],[/Задний бампер/gi,"Rear Bumper"],[/Фара левая/gi,"Left Headlight"],[/Фара правая/gi,"Right Headlight"],[/Крыло переднее левое/gi,"Front Left Fender"],[/Крыло переднее правое/gi,"Front Right Fender"],[/Крыло/gi,"Fender"],[/Капот/gi,"Bonnet / Hood"],[/Глушитель выхлопной/gi,"Exhaust Muffler"],[/Руль/gi,"Steering Wheel"],[/Амортизатор/gi,"Shock Absorber"],[/Тормозной суппорт/gi,"Brake Caliper"],[/Тормозной диск/gi,"Brake Disc"],[/Радиатор/gi,"Radiator"],[/КПП/gi,"Gearbox"],[/Подушка безопасности/gi,"Airbag"],[/Блок управления/gi,"Control Unit"],[/Датчик/gi,"Sensor"],[/Боковое зеркало/gi,"Side Mirror"],[/Дверь левая/gi,"Left Door"],[/Дверь правая/gi,"Right Door"],[/Дверь/gi,"Door"],[/Фонарь задний/gi,"Tail Light"],[/[А-Яа-яЁё]+/g,""]];
+  if(window.CATALOG_DATA){
+    window.CATALOG_DATA.forEach(x=>{
+      if(CM[x.cat_en]) x.cat_en=CM[x.cat_en];
+      if(/[А-Яа-яЁё]/.test(x.t_en||"")){
+        let s=x.t_en||x.t_ru||"";
+        TM.forEach(([r,w])=>{s=s.replace(r,w);});
+        x.t_en=s.replace(/\s{2,}/g," ").trim();
+      }
+    });
+  }
+  function syncUI(){
+    const ru=(typeof lang!=="undefined"?lang:localStorage.getItem("ldp_lang")||"ru")==="ru";
+    const nd=document.getElementById("navDel"),nw=document.getElementById("navWh"),nc=document.getElementById("navCnt");
+    if(nd){nd.textContent=ru?"Доставка и оплата":"Delivery & Payment";nw.textContent=ru?"Опт и СТО":"Wholesale & B2B";nc.textContent=ru?"Контакты":"Contacts";}
+    document.querySelectorAll("select option").forEach(o=>{if(!ru&&CM[o.textContent.trim()])o.textContent=CM[o.textContent.trim()];});
+  }
+  setInterval(syncUI, 250);
+  document.addEventListener("DOMContentLoaded", syncUI);
+})();
+</script>
 
 </body></html>
