@@ -102,6 +102,16 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 .b-tile:nth-child(10){background:linear-gradient(145deg,#9f1239,#680923);color:#fff}
 .b-tile:nth-child(11){background:linear-gradient(145deg,#374151,#1f2937);color:#fff}
 .b-tile:nth-child(12){background:linear-gradient(145deg,#1d4ed8,#1e3a8a);color:#fff}
+
+.lb{display:none;position:fixed;inset:0;background:rgba(5,15,20,.94);z-index:200;align-items:center;justify-content:center;flex-direction:column;padding:16px;user-select:none}
+.lb-img{max-width:92vw;max-height:78vh;object-fit:contain;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.18);color:#fff;border:none;width:48px;height:48px;border-radius:50%;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lb-nav:hover{background:rgba(255,255,255,.35)}
+.lb-prev{left:14px}.lb-next{right:14px}
+.lb-close{position:fixed;top:16px;right:20px;background:none;border:none;color:#fff;font-size:34px;cursor:pointer}
+.lb-cnt{color:#e5e7eb;margin-top:12px;font-size:15px;font-weight:700}
+.modal-imgs img{cursor:zoom-in;transition:.2s}
+.modal-imgs img:hover{transform:scale(1.03);box-shadow:0 4px 12px rgba(0,0,0,.2)}
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
@@ -265,6 +275,71 @@ window.goHome = function(e) {
   if (window.history && window.history.replaceState) {
     window.history.replaceState(null, '', window.location.pathname);
   }
+};
+</script>
+
+<div class="lb" id="lbBox" onclick="if(event.target===this)closeLb()">
+  <button class="lb-close" onclick="closeLb()">×</button>
+  <button class="lb-nav lb-prev" onclick="stepLb(-1)">‹</button>
+  <img class="lb-img" id="lbImg" src="" />
+  <button class="lb-nav lb-next" onclick="stepLb(1)">›</button>
+  <div class="lb-cnt" id="lbCnt"></div>
+</div>
+
+<script>
+window.LB_IMGS = [];
+window.LB_IDX = 0;
+window.openLb = function(imgs, idx) {
+  window.LB_IMGS = imgs || [];
+  window.LB_IDX = idx || 0;
+  window.renderLb();
+  document.getElementById('lbBox').style.display = 'flex';
+};
+window.closeLb = function() {
+  document.getElementById('lbBox').style.display = 'none';
+};
+window.stepLb = function(d) {
+  var len = window.LB_IMGS.length;
+  if (!len) return;
+  window.LB_IDX = (window.LB_IDX + d + len) % len;
+  window.renderLb();
+};
+window.renderLb = function() {
+  var len = window.LB_IMGS.length;
+  if (!len) return;
+  document.getElementById('lbImg').src = window.LB_IMGS.at(window.LB_IDX);
+  document.getElementById('lbCnt').textContent = (window.LB_IDX + 1) + ' / ' + len;
+};
+document.addEventListener('keydown', function(e) {
+  if (document.getElementById('lbBox').style.display !== 'flex') return;
+  if (e.key === 'ArrowRight') window.stepLb(1);
+  if (e.key === 'ArrowLeft') window.stepLb(-1);
+  if (e.key === 'Escape') window.closeLb();
+});
+(function(){
+  var sx = 0, box = document.getElementById('lbBox');
+  box.addEventListener('touchstart', function(e){ sx = e.changedTouches.item(0).screenX; }, {passive:true});
+  box.addEventListener('touchend', function(e){
+    var dx = e.changedTouches.item(0).screenX - sx;
+    if (Math.abs(dx) > 40) window.stepLb(dx < 0 ? 1 : -1);
+  }, {passive:true});
+})();
+window.openM = function(id) {
+  var x = (window.CATALOG_DATA || []).find(function(v){ return v.id === id; });
+  if (!x) return;
+  var isEn = (typeof lang !== 'undefined' && lang === 'en');
+  var tt = isEn ? x.t_en : x.t_ru;
+  var pr = isEn ? ('$' + x.usd.toLocaleString('en-US')) : (x.rub.toLocaleString('ru-RU') + ' ₽');
+  var ph = isEn ? '971553733867' : '79990592544';
+  var msg = isEn ? ('Hello! Interested in part from luxdubaiparts.com: ' + x.t_en + (x.oem ? ' (OEM: ' + x.oem + ')' : '') + ' — $' + x.usd.toLocaleString('en-US'))
+                 : ('Здравствуйте! Интересует с luxdubaiparts.com: ' + x.t_ru + (x.oem ? ' (OEM: ' + x.oem + ')' : '') + ' — ' + x.rub.toLocaleString('ru-RU') + ' руб.');
+  var lk = String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47) + ph + '?text=' + encodeURIComponent(msg);
+  var thumbs = x.imgs.map(function(u, i){ return '<img src="' + u + '" onclick="openLb(window.CUR_MODAL_IMGS,' + i + ')" />'; }).join('');
+  window.CUR_MODAL_IMGS = x.imgs;
+  var cartTxt = isEn ? '+ Cart' : '+ В заказ';
+  var waTxt = isEn ? 'Order via WhatsApp' : 'Заказать в WhatsApp';
+  document.getElementById('modalContent').innerHTML = '<button style="float:right;background:none;border:none;color:#0c5261;font-size:26px;cursor:pointer" onclick="closeModal()">×</button><h2 style="color:#0c5261;padding-right:28px">' + tt + '</h2><p style="color:#5b676d;font-size:13px;margin-top:4px">' + x.brand + (x.oem ? ' • OEM: ' + x.oem : '') + ' • ' + (isEn ? 'Click any photo to zoom & swipe' : 'Нажмите на фото для увеличения и листания') + '</p><div class="modal-imgs">' + thumbs + '</div><div class="price">' + pr + '</div><div class="btn-row"><a class="btn-wa" href="' + lk + '" target="_blank">' + waTxt + '</a><button class="btn-cart" onclick="addCart(' + x.id + ',this)">' + cartTxt + '</button></div>';
+  document.getElementById('itemModal').style.display = 'flex';
 };
 </script>
 
