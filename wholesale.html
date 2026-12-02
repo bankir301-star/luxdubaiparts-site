@@ -165,24 +165,20 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div>
         <textarea id="wList" class="fld" rows="3" placeholder="Укажите VIN или список нужных OEM-номеров..."></textarea>
-        <div><a id="waWhLink" class="btn-s" href="https://wa.me" target="_blank" onclick="updWh()" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</a><a id="tgWhLink" class="btn-s btn-tg" href="tg://resolve?phone=79990592544" onclick="updWh()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a></div>
+        <button class="btn-s" onclick="sendWh()" data-ru="Отправить заявку в WhatsApp" data-en="Send B2B Request via WhatsApp">Отправить заявку в WhatsApp</button>
       </div>
     </div>
   </div>
 </div>
 <script>
-function updWh(){
-  const n = document.getElementById('wName').value;
-  const p = document.getElementById('wPhone').value;
-  const l = document.getElementById('wList').value;
-  const ru = (typeof lang === 'undefined' || lang === 'ru');
-  const ph = ru ? '79990592544' : '971553733867';
-  const txt = encodeURIComponent('B2B / VIN заявка luxdubaiparts.com | ' + n + ' | ' + p + ' | ' + l);
-  document.getElementById('waWhLink').href = 'https://whatsapp.com' + ph + '&text=' + txt;
-  document.getElementById('tgWhLink').href = 'https://t.me' + txt;
+function sendWh(){
+  const n=document.getElementById('wName').value, p=document.getElementById('wPhone').value, l=document.getElementById('wList').value;
+  const msg=encodeURIComponent('Оптовая заявка с luxdubaiparts.com:
+Компания: '+n+'
+Контакт: '+p+'
+Запрос: '+l);
+  window.open('https://wa.me');
 }
-document.addEventListener('DOMContentLoaded', updWh);
-['wName','wPhone','wList'].forEach(id => document.getElementById(id).addEventListener('input', updWh));
 </script>
 </main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
