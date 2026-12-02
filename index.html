@@ -86,29 +86,27 @@ input,select{background:rgba(255,255,255,.95);border:1px solid rgba(12,82,97,.25
 @media(max-width:960px){.hero-wrap{grid-template-columns:1fr}}
 .brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
 @media(max-width:520px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.b-tile{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 4px;min-height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.2s;color:#fff;text-align:center}
-.b-tile:hover{background:rgba(255,255,255,.25);border-color:#d4af37;transform:translateY(-2px)}
-.b-tile img{width:34px;height:34px;object-fit:contain;display:block}
-.b-tile span{font-size:11px;font-weight:700;line-height:1.1;white-space:nowrap}
-
-.lb{display:none;position:fixed;inset:0;background:rgba(5,15,20,.94);z-index:200;align-items:center;justify-content:center;flex-direction:column;padding:16px;user-select:none}
-.lb-img{max-width:92vw;max-height:78vh;object-fit:contain;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
-.lb-nav{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.18);color:#fff;border:none;width:48px;height:48px;border-radius:50%;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.lb-nav:hover{background:rgba(255,255,255,.35)}
-.lb-prev{left:14px}.lb-next{right:14px}
-.lb-close{position:fixed;top:16px;right:20px;background:none;border:none;color:#fff;font-size:34px;cursor:pointer}
-.lb-cnt{color:#e5e7eb;margin-top:12px;font-size:15px;font-weight:700}
-.modal-imgs img{cursor:zoom-in;transition:.2s}
-.modal-imgs img:hover{transform:scale(1.03);box-shadow:0 4px 12px rgba(0,0,0,.2)}
-
-.contacts,.footer-contacts{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
-.contacts a,.footer-contacts a{display:inline-flex;align-items:center;gap:5px;padding:7px 13px;border-radius:10px;font-size:13px;font-weight:700;text-decoration:none;color:#1c2529 !important;background:linear-gradient(145deg,#fffdf7,#f7ebd2);border:1.5px solid #d4af37;box-shadow:0 3px 9px rgba(184,134,11,.18),inset 0 1px 0 rgba(255,255,255,.9);transition:.2s}
-.contacts a:hover,.footer-contacts a:hover{background:linear-gradient(145deg,#f8e3a8,#e6be62);border-color:#b8860b;transform:translateY(-2px);box-shadow:0 6px 14px rgba(184,134,11,.32)}
+.b-tile{border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:11px 4px;min-height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:.25s;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+.b-tile:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.35);filter:brightness(1.06)}
+.b-tile img{width:36px;height:36px;object-fit:contain;display:block}
+.b-tile span{font-size:11px;font-weight:800;letter-spacing:.3px}
+.b-tile:nth-child(1){background:linear-gradient(145deg,#e10600,#a80000);color:#fff}
+.b-tile:nth-child(2){background:linear-gradient(145deg,#a3e635,#65a30d);color:#111827}
+.b-tile:nth-child(3){background:linear-gradient(145deg,#12263d,#091421);color:#fff}
+.b-tile:nth-child(4){background:linear-gradient(145deg,#b0b7c3,#7b8391);color:#111827}
+.b-tile:nth-child(5){background:linear-gradient(145deg,#d95f18,#9a3412);color:#fff}
+.b-tile:nth-child(6){background:linear-gradient(145deg,#60a5fa,#2563eb);color:#fff}
+.b-tile:nth-child(7){background:linear-gradient(145deg,#ffffff,#e5e7eb);color:#111827}
+.b-tile:nth-child(8){background:linear-gradient(145deg,#065f46,#022c22);color:#fff}
+.b-tile:nth-child(9){background:linear-gradient(145deg,#facc15,#ca8a04);color:#111827}
+.b-tile:nth-child(10){background:linear-gradient(145deg,#9f1239,#680923);color:#fff}
+.b-tile:nth-child(11){background:linear-gradient(145deg,#374151,#1f2937);color:#fff}
+.b-tile:nth-child(12){background:linear-gradient(145deg,#1d4ed8,#1e3a8a);color:#fff}
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
 <header><div class="nav"><a href="./" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
-<section class="hero"><div class="hero-wrap"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div><div class="brand-grid"><div class="b-tile" onclick="pickBrand('Ferrari')"><img src="logos/ferrari.svg" alt="Ferrari" /><span>Ferrari</span></div><div class="b-tile" onclick="pickBrand('Lamborghini')"><img src="logos/lamborghini.svg?v=8" alt="Lamborghini" /><span>Lamborghini</span></div><div class="b-tile" onclick="pickBrand('Mercedes-Benz')"><img src="logos/mercedes.svg?v=8" alt="Mercedes-Benz" /><span>Mercedes-Benz</span></div><div class="b-tile" onclick="pickBrand('Porsche')"><img src="logos/porsche.svg?v=8" alt="Porsche" /><span>Porsche</span></div><div class="b-tile" onclick="pickBrand('McLaren')"><img src="logos/mclaren.svg?v=8" alt="McLaren" /><span>McLaren</span></div><div class="b-tile" onclick="pickBrand('Rolls-Royce')"><img src="logos/rollsroyce.svg" alt="Rolls-Royce" /><span>Rolls-Royce</span></div><div class="b-tile" onclick="pickBrand('Bentley')"><img src="logos/bentley.svg?v=8" alt="Bentley" /><span>Bentley</span></div><div class="b-tile" onclick="pickBrand('Aston Martin')"><img src="logos/astonmartin.svg?v=8" alt="Aston Martin" /><span>Aston Martin</span></div><div class="b-tile" onclick="pickBrand('Land Rover')"><img src="logos/landrover.svg?v=8" alt="Land Rover" /><span>Land Rover</span></div><div class="b-tile" onclick="pickBrand('Maserati')"><img src="logos/maserati.svg" alt="Maserati" /><span>Maserati</span></div><div class="b-tile" onclick="pickBrand('BMW')"><img src="logos/bmw.svg?v=8" alt="BMW" /><span>BMW</span></div><div class="b-tile" onclick="pickBrand('Audi')"><img src="logos/audi.svg?v=8" alt="Audi" /><span>Audi</span></div></div></div></section>
+<section class="hero"><div class="hero-wrap"><div class="hero-inner"><h1 id="heroTitle"></h1><p id="heroSub"></p><div class="badges" id="heroBadges"></div></div><div class="brand-grid"><div class="b-tile" onclick="pickBrand('Ferrari')"><img src="logos/ferrari.svg" alt="Ferrari" /><span>Ferrari</span></div><div class="b-tile" onclick="pickBrand('Lamborghini')"><img src="logos/lamborghini.svg?v=3" alt="Lamborghini" /><span>Lamborghini</span></div><div class="b-tile" onclick="pickBrand('Mercedes-Benz')"><img src="logos/mercedes.svg?v=2" alt="Mercedes-Benz" /><span>Mercedes-Benz</span></div><div class="b-tile" onclick="pickBrand('Porsche')"><img src="logos/porsche.svg?v=3" alt="Porsche" /><span>Porsche</span></div><div class="b-tile" onclick="pickBrand('McLaren')"><img src="logos/mclaren.svg" alt="McLaren" /><span>McLaren</span></div><div class="b-tile" onclick="pickBrand('Rolls-Royce')"><img src="logos/rollsroyce.svg" alt="Rolls-Royce" /><span>Rolls-Royce</span></div><div class="b-tile" onclick="pickBrand('Bentley')"><img src="logos/bentley.svg?v=3" alt="Bentley" /><span>Bentley</span></div><div class="b-tile" onclick="pickBrand('Aston Martin')"><img src="logos/astonmartin.svg" alt="Aston Martin" /><span>Aston Martin</span></div><div class="b-tile" onclick="pickBrand('Land Rover')"><img src="logos/landrover.svg?v=2" alt="Land Rover" /><span>Land Rover</span></div><div class="b-tile" onclick="pickBrand('Maserati')"><img src="logos/maserati.svg" alt="Maserati" /><span>Maserati</span></div><div class="b-tile" onclick="pickBrand('BMW')"><img src="logos/bmw.svg?v=3" alt="BMW" /><span>BMW</span></div><div class="b-tile" onclick="pickBrand('Audi')"><img src="logos/audi.svg" alt="Audi" /><span>Audi</span></div></div></div></section>
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
 <div class="beach-wave"></div>
@@ -267,71 +265,6 @@ window.goHome = function(e) {
   if (window.history && window.history.replaceState) {
     window.history.replaceState(null, '', window.location.pathname);
   }
-};
-</script>
-
-<div class="lb" id="lbBox" onclick="if(event.target===this)closeLb()">
-  <button class="lb-close" onclick="closeLb()">×</button>
-  <button class="lb-nav lb-prev" onclick="stepLb(-1)">‹</button>
-  <img class="lb-img" id="lbImg" src="" />
-  <button class="lb-nav lb-next" onclick="stepLb(1)">›</button>
-  <div class="lb-cnt" id="lbCnt"></div>
-</div>
-
-<script>
-window.LB_IMGS = [];
-window.LB_IDX = 0;
-window.openLb = function(imgs, idx) {
-  window.LB_IMGS = imgs || [];
-  window.LB_IDX = idx || 0;
-  window.renderLb();
-  document.getElementById('lbBox').style.display = 'flex';
-};
-window.closeLb = function() {
-  document.getElementById('lbBox').style.display = 'none';
-};
-window.stepLb = function(d) {
-  var len = window.LB_IMGS.length;
-  if (!len) return;
-  window.LB_IDX = (window.LB_IDX + d + len) % len;
-  window.renderLb();
-};
-window.renderLb = function() {
-  var len = window.LB_IMGS.length;
-  if (!len) return;
-  document.getElementById('lbImg').src = window.LB_IMGS.at(window.LB_IDX);
-  document.getElementById('lbCnt').textContent = (window.LB_IDX + 1) + ' / ' + len;
-};
-document.addEventListener('keydown', function(e) {
-  if (document.getElementById('lbBox').style.display !== 'flex') return;
-  if (e.key === 'ArrowRight') window.stepLb(1);
-  if (e.key === 'ArrowLeft') window.stepLb(-1);
-  if (e.key === 'Escape') window.closeLb();
-});
-(function(){
-  var sx = 0, box = document.getElementById('lbBox');
-  box.addEventListener('touchstart', function(e){ sx = e.changedTouches.item(0).screenX; }, {passive:true});
-  box.addEventListener('touchend', function(e){
-    var dx = e.changedTouches.item(0).screenX - sx;
-    if (Math.abs(dx) > 40) window.stepLb(dx < 0 ? 1 : -1);
-  }, {passive:true});
-})();
-window.openM = function(id) {
-  var x = (window.CATALOG_DATA || []).find(function(v){ return v.id === id; });
-  if (!x) return;
-  var isEn = (typeof lang !== 'undefined' && lang === 'en');
-  var tt = isEn ? x.t_en : x.t_ru;
-  var pr = isEn ? ('$' + x.usd.toLocaleString('en-US')) : (x.rub.toLocaleString('ru-RU') + ' ₽');
-  var ph = isEn ? '971553733867' : '79990592544';
-  var msg = isEn ? ('Hello! Interested in part from luxdubaiparts.com: ' + x.t_en + (x.oem ? ' (OEM: ' + x.oem + ')' : '') + ' — $' + x.usd.toLocaleString('en-US'))
-                 : ('Здравствуйте! Интересует с luxdubaiparts.com: ' + x.t_ru + (x.oem ? ' (OEM: ' + x.oem + ')' : '') + ' — ' + x.rub.toLocaleString('ru-RU') + ' руб.');
-  var lk = String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47) + ph + '?text=' + encodeURIComponent(msg);
-  var thumbs = x.imgs.map(function(u, i){ return '<img src="' + u + '" onclick="openLb(window.CUR_MODAL_IMGS,' + i + ')" />'; }).join('');
-  window.CUR_MODAL_IMGS = x.imgs;
-  var cartTxt = isEn ? '+ Cart' : '+ В заказ';
-  var waTxt = isEn ? 'Order via WhatsApp' : 'Заказать в WhatsApp';
-  document.getElementById('modalContent').innerHTML = '<button style="float:right;background:none;border:none;color:#0c5261;font-size:26px;cursor:pointer" onclick="closeModal()">×</button><h2 style="color:#0c5261;padding-right:28px">' + tt + '</h2><p style="color:#5b676d;font-size:13px;margin-top:4px">' + x.brand + (x.oem ? ' • OEM: ' + x.oem : '') + ' • ' + (isEn ? 'Click any photo to zoom & swipe' : 'Нажмите на фото для увеличения и листания') + '</p><div class="modal-imgs">' + thumbs + '</div><div class="price">' + pr + '</div><div class="btn-row"><a class="btn-wa" href="' + lk + '" target="_blank">' + waTxt + '</a><button class="btn-cart" onclick="addCart(' + x.id + ',this)">' + cartTxt + '</button></div>';
-  document.getElementById('itemModal').style.display = 'flex';
 };
 </script>
 
