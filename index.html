@@ -147,19 +147,7 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   text-shadow:0 1px 0 rgba(255,255,255,.85);
 }
 
-footer p, #footerSub, #fSub {
-  font-family: 'Cinzel', Georgia, 'Times New Roman', serif !important;
-  font-size: 15px !important;
-  font-weight: 700 !important;
-  letter-spacing: 1.1px !important;
-  color: #0c5261 !important;
-  background: linear-gradient(90deg, rgba(212,175,55,.14), rgba(212,175,55,.04)) !important;
-  border-left: 3px solid #d4af37 !important;
-  padding: 8px 14px !important;
-  border-radius: 0 8px 8px 0 !important;
-  display: inline-block !important;
-  margin-top: 8px !important;
-}
+
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 <link href="https://://googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
 </head><body>
@@ -339,30 +327,6 @@ window.goHome = function(e) {
 </script>
 
 
-<script>
-(function(){
-  function styleTagline(){
-    document.querySelectorAll('footer *').forEach(function(el){
-      if(el.children.length === 0 && (el.textContent.indexOf('Dubai, UAE') !== -1 || el.textContent.indexOf('Прямые поставки') !== -1)){
-        el.style.fontFamily = "'Playfair Display', Georgia, serif";
-        el.style.fontSize = "17px";
-        el.style.fontWeight = "700";
-        el.style.fontStyle = "italic";
-        el.style.letterSpacing = "0.6px";
-        el.style.color = "#0c5261";
-        el.style.background = "linear-gradient(90deg, rgba(212,175,55,0.22), rgba(255,255,255,0.65), rgba(212,175,55,0.22))";
-        el.style.border = "1px solid #d4af37";
-        el.style.padding = "8px 18px";
-        el.style.borderRadius = "10px";
-        el.style.display = "inline-block";
-        el.style.marginTop = "10px";
-        el.style.boxShadow = "0 3px 10px rgba(184,134,11,0.15)";
-      }
-    });
-  }
-  styleTagline();
-  setInterval(styleTagline, 500);
-})();
-</script>
+
 
 </body></html>
