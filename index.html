@@ -361,4 +361,54 @@ window.goHome = function(e) {
 })();
 </script>
 
+
+<style>
+#ldpLb{display:none;position:fixed;inset:0;background:rgba(5,18,24,0.94);z-index:99999;align-items:center;justify-content:center;flex-direction:column;user-select:none;}
+#ldpLb.open{display:flex;}
+#ldpLbImg{max-width:90vw;max-height:82vh;object-fit:contain;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.6);}
+.ldp-arr{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.3);width:52px;height:52px;border-radius:50%;font-size:28px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s;}
+.ldp-arr:hover{background:#c59b3b;color:#0b2a34;}
+#ldpPrev{left:18px;} #ldpNext{right:18px;}
+#ldpClose{position:fixed;top:18px;right:22px;background:rgba(255,255,255,0.16);color:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:24px;cursor:pointer;}
+#ldpCnt{color:#f5d580;font-weight:700;margin-top:12px;font-size:15px;}
+</style>
+<div id="ldpLb" onclick="if(event.target===this)this.classList.remove('open')">
+  <button id="ldpClose" onclick="document.getElementById('ldpLb').classList.remove('open')">&times;</button>
+  <button id="ldpPrev" class="ldp-arr" onclick="stepLb(-1)">&#8249;</button>
+  <img id="ldpLbImg" src=""/>
+  <button id="ldpNext" class="ldp-arr" onclick="stepLb(1)">&#8250;</button>
+  <div id="ldpCnt"></div>
+</div>
+<script>
+let lbArr=[], lbIdx=0;
+function openLb(arr, idx){
+  lbArr=arr; lbIdx=idx;
+  document.getElementById('ldpLbImg').src=lbArr[lbIdx];
+  document.getElementById('ldpCnt').textContent=(lbIdx+1)+' / '+lbArr.length;
+  document.getElementById('ldpPrev').style.display=lbArr.length>1?'flex':'none';
+  document.getElementById('ldpNext').style.display=lbArr.length>1?'flex':'none';
+  document.getElementById('ldpLb').classList.add('open');
+}
+function stepLb(d){
+  if(!lbArr.length)return;
+  lbIdx=(lbIdx+d+lbArr.length)%lbArr.length;
+  openLb(lbArr, lbIdx);
+}
+document.addEventListener('click', function(e){
+  const img=e.target.closest('img');
+  if(!img || img.id==='ldpLbImg' || img.closest('header') || img.closest('footer') || img.closest('.b-tile')) return;
+  const box=img.closest('.modal, .m-box, .m-card, [class*="modal"], .pg') || img.parentElement;
+  if(!box || box.classList.contains('card') || box.classList.contains('p-card')) return;
+  const imgs=Array.from(box.querySelectorAll('img')).map(x=>x.src).filter(Boolean);
+  const idx=imgs.indexOf(img.src);
+  if(idx!==-1){ e.preventDefault(); e.stopPropagation(); openLb(imgs, idx); }
+}, true);
+document.addEventListener('keydown', function(e){
+  if(!document.getElementById('ldpLb').classList.contains('open')) return;
+  if(e.key==='ArrowLeft') stepLb(-1);
+  if(e.key==='ArrowRight') stepLb(1);
+  if(e.key==='Escape') document.getElementById('ldpLb').classList.remove('open');
+});
+</script>
+
 </body></html>
