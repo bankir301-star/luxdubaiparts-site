@@ -125,6 +125,12 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   transform: translateY(-2px) !important;
   box-shadow: 0 6px 14px rgba(184, 134, 11, 0.35) !important;
 }
+
+.trust-strip{margin-top:16px;padding-top:14px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.trust-grp{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.trust-lbl{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:#0c5261;margin-right:2px}
+.pay-badge{display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 10px;border-radius:8px;background:#ffffff;border:1px solid #d4af37;box-shadow:0 2px 6px rgba(12,82,97,.12);font-family:Arial,sans-serif;font-weight:900;font-size:12px;letter-spacing:.4px}
+.pay-badge svg{height:18px;width:auto;display:block}
 </style>  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
@@ -133,7 +139,28 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 <div class="controls"><input id="searchInput" oninput="resetAndRender()"/><select id="brandSelect" onchange="resetAndRender()"></select><select id="catSelect" onchange="resetAndRender()"></select></div>
 <div class="grid" id="catalogGrid"></div><div class="pager"><button id="loadMoreBtn" onclick="loadMore()"></button></div>
 <div class="beach-wave"></div>
-<footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div></footer>
+<footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
+<div class="trust-strip">
+  <div class="trust-grp">
+    <span class="trust-lbl">Delivery:</span>
+    <span class="pay-badge" style="background:#ffcc00;color:#d40511;font-style:italic;font-size:13px">DHL</span>
+    <span class="pay-badge"><span style="color:#4d148c">Fed</span><span style="color:#ff6600">Ex</span></span>
+    <span class="pay-badge" style="background:#351c15;color:#ffb500;border-color:#ffb500">UPS</span>
+  </div>
+  <div class="trust-grp">
+    <span class="trust-lbl">Payment:</span>
+    <span class="pay-badge" style="color:#1a1f71;font-style:italic;font-size:13px">VISA</span>
+    <span class="pay-badge" style="gap:4px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 22"><circle cx="13" cy="11" r="9" fill="#eb001b"/><circle cx="23" cy="11" r="9" fill="#f79e1b" fill-opacity="0.88"/></svg>
+      <span style="color:#1c2529;font-size:11px">Mastercard</span>
+    </span>
+    <span class="pay-badge" style="font-style:italic"><span style="color:#003087">Pay</span><span style="color:#0079c1">Pal</span></span>
+    <span class="pay-badge" style="background:#eefaf6;color:#26a17b;border-color:#26a17b">₮ USDT</span>
+    <span class="pay-badge" style="background:#fff7ed;color:#f7931a;border-color:#f7931a">₿ Bitcoin</span>
+  </div>
+</div>
+
+</footer>
 <div class="modal" id="itemModal" onclick="if(event.target===this)closeModal()"><div class="modal-box" id="modalContent"></div></div>
 <script src="catalog_data.js"></script><script>
 let lang='ru',limit=48;const DATA=window.CATALOG_DATA||[],WA=String.fromCharCode(104,116,116,112,115,58,47,47,119,97,46,109,101,47);
