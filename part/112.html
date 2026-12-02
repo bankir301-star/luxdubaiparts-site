@@ -152,7 +152,26 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 .cd:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(11,59,68,0.12);}
 .cd img{width:100%;height:190px;object-fit:cover;background:#f4fafb;}
 .cdb{padding:14px;flex:1;display:flex;flex-direction:column;justify-content:space-between;}
-</style></head><body>
+</style>
+<style>
+.modal img, .m-box img, .m-card img, [class*="modal"] img, .mimg, .th img {
+  cursor: pointer !important;
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease !important;
+  border: 2px solid transparent;
+}
+.modal img:hover, .m-box img:hover, .m-card img:hover, [class*="modal"] img:hover, .mimg:hover, .th img:hover {
+  transform: translateY(-4px) scale(1.03) !important;
+  box-shadow: 0 12px 24px rgba(11, 59, 68, 0.24), 0 0 0 2px #c59b3b !important;
+  border-color: #c59b3b !important;
+  position: relative;
+  z-index: 5;
+}
+.modal img:active, .m-box img:active, .mimg:active, .th img:active {
+  transform: translateY(-1px) scale(1.01) !important;
+}
+</style>
+
+</head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
 <header><div class="nav"><a href="../index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"><a href="tel:+74952970987">+7 495 297-09-87</a> <a href="https://wa.me" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="https://wa.me" target="_blank">Дубай: +971 55 373 38 67</a></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
 <div class="quick-bar"><a class="q-pill" href="../delivery.html" id="navDel">Доставка и оплата</a><a class="q-pill" href="../wholesale.html" id="navWh">Опт и СТО</a><a class="q-pill" href="../contacts.html" id="navCnt">Контакты</a></div>
