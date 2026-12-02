@@ -165,21 +165,14 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div>
         <textarea id="wList" class="fld" rows="3" placeholder="Укажите VIN или список нужных OEM-номеров..."></textarea>
-        <button class="btn-s" onclick="sendWh()" data-ru="Отправить заявку в WhatsApp" data-en="Send B2B Request via WhatsApp">Отправить заявку в WhatsApp</button>
+        <div>
+          <button type="button" class="btn-s" onclick="goMsg('wa')" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</button>
+          <button type="button" class="btn-s btn-tg" onclick="goMsg('tg')" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</button>
+        </div>
       </div>
     </div>
   </div>
 </div>
-<script>
-function sendWh(){
-  const n=document.getElementById('wName').value, p=document.getElementById('wPhone').value, l=document.getElementById('wList').value;
-  const msg=encodeURIComponent('Оптовая заявка с luxdubaiparts.com:
-Компания: '+n+'
-Контакт: '+p+'
-Запрос: '+l);
-  window.open('https://wa.me');
-}
-</script>
 </main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
   <span class="pay-badge" style="background:#ffcc00;border-color:#d40511;padding:4px 14px"><img src="logos/dhl.svg" alt="DHL" style="height:22px"></span>

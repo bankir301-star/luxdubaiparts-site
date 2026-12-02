@@ -178,24 +178,14 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div style="display:flex;flex-direction:column;justify-content:center;">
         <div id="cRes" style="font-size:22px;font-weight:800;color:#0b2a34;margin-bottom:12px;">Ориентировочно: ~$210 USD (5–8 дней)</div>
-        <button class="btn-s" onclick="sendCalc()" data-ru="Отправить расчёт в WhatsApp" data-en="Send Quote to WhatsApp">Отправить расчёт в WhatsApp</button>
+        <div>
+          <button type="button" class="btn-s" onclick="goMsg('wa')" data-ru="Отправить расчёт в WhatsApp" data-en="Send Quote to WhatsApp">Отправить расчёт в WhatsApp</button>
+          <button type="button" class="btn-s btn-tg" onclick="goMsg('tg')" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</button>
+        </div>
       </div>
     </div>
   </div>
 </div>
-<script>
-function calcShip(){
-  const w = parseInt(document.getElementById('cType').value||15);
-  const usd = Math.round(w * 14);
-  document.getElementById('cRes').textContent = (lang==='ru'?'Ориентировочно: ~$':'Estimated: ~$') + usd + ' USD (5–9 days)';
-}
-function sendCalc(){
-  const t = document.getElementById('cType').selectedOptions[0].text;
-  const c = document.getElementById('cCity').value;
-  const msg = encodeURIComponent('Здравствуйте! Нужен точный расчёт доставки с luxdubaiparts.com: ' + t + ', город: ' + c);
-  window.open('https://wa.me' + msg, '_blank');
-}
-</script>
 </main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
   <span class="pay-badge" style="background:#ffcc00;border-color:#d40511;padding:4px 14px"><img src="logos/dhl.svg" alt="DHL" style="height:22px"></span>
