@@ -129,34 +129,59 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 .q-pill.act{background:#0b3b44;color:#f5d580;border-color:#0b3b44;}
 
 .wrap{max-width:1280px;margin:0 auto;padding:22px 16px 50px;}
-.cr{font-size:13px;color:#355963;margin-bottom:14px;font-weight:500;}
-.cr a{color:#0b5d6e;text-decoration:none;font-weight:600;}
-.box{background:rgba(255,255,255,0.95);border:1px solid rgba(11,59,68,0.12);border-radius:20px;padding:26px;box-shadow:0 12px 32px rgba(11,59,68,0.08);}
-.pg{display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;}
-@media(max-width:860px){.pg{grid-template-columns:1fr;}}
-.mimg{width:100%;height:420px;object-fit:contain;background:#f4fafb;border-radius:14px;border:1px solid #d5eaef;}
-.th{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
-.th img{width:66px;height:66px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;background:#f4fafb;}
-.th img.on,.th img:hover{border-color:#c59b3b;}
-.bdg{display:inline-block;background:#e6f4f7;border:1px solid #bfe0e7;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:700;color:#0b3b44;margin:0 6px 8px 0;}
-.pbox{background:linear-gradient(135deg,#fffbf0,#f9ecc8);border:1px solid #e4c882;border-radius:14px;padding:16px;margin:14px 0;}
-.prub{font-size:28px;font-weight:800;color:#0b2a34;}
-.pusd{font-size:14px;color:#6e561d;font-weight:600;margin-top:2px;}
-.pbtn{display:block;width:100%;padding:13px;border-radius:12px;font-weight:700;font-size:15px;text-align:center;color:#fff;border:none;cursor:pointer;margin-bottom:9px;text-decoration:none;}
-.b1{background:#d92b2b;}.b2{background:#1fa855;}.b3{background:#229ed9;}
-.sp{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px;}
-.sp td{padding:9px 4px;border-bottom:1px solid #e7f2f5;}
-.sp td:first-child{color:#4d6e78;width:40%;}
-.cds{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:18px;}
-.cd{background:#fff;border:1px solid #d4e8ed;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:.15s;}
-.cd:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(11,59,68,0.12);}
-.cd img{width:100%;height:190px;object-fit:cover;background:#f4fafb;}
-.cdb{padding:14px;flex:1;display:flex;flex-direction:column;justify-content:space-between;}
+.cr{font-size:13px;color:#355963;margin-bottom:14px;}.cr a{color:#0b5d6e;text-decoration:none;font-weight:600;}
+.box{background:rgba(255,255,255,0.96);border:1px solid rgba(11,59,68,0.12);border-radius:20px;padding:28px;box-shadow:0 12px 32px rgba(11,59,68,0.08);}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px;}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0;}
+@media(max-width:820px){.grid2{grid-template-columns:1fr;}}
+.card-i{background:#f3fafb;border:1px solid #cde6ec;border-radius:14px;padding:18px;}
+.card-i h3{color:#0b3b44;font-size:17px;margin-bottom:8px;}
+.calc{background:linear-gradient(135deg,#fffbf0,#f9ecc8);border:1px solid #e4c882;border-radius:16px;padding:20px;margin-top:20px;}
+.fld{width:100%;padding:11px 14px;border-radius:10px;border:1px solid #bddae0;font-size:14px;margin:6px 0 12px;background:#fff;}
+.btn-s{display:inline-block;padding:13px 22px;border-radius:12px;background:#1fa855;color:#fff;font-weight:700;font-size:15px;border:none;cursor:pointer;text-decoration:none;text-align:center;}
+.btn-tg{background:#229ed9;margin-left:8px;}
+.tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
+.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid #d9ecee;text-align:left;}
+.tbl th{background:#e7f5f7;color:#0b3b44;}
 </style></head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
-<header><div class="nav"><a href="index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"><a href="tel:+74952970987">+7 495 297-09-87</a> <a href="https://wa.me" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="https://wa.me" target="_blank">Дубай: +971 55 373 38 67</a></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
+<header><div class="nav"><a href="index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
 <div class="quick-bar"><a class="q-pill" href="delivery.html" id="navDel">Доставка и оплата</a><a class="q-pill" href="wholesale.html" id="navWh">Опт и СТО</a><a class="q-pill act" href="contacts.html" id="navCnt">Контакты</a></div>
-<main class="wrap"><div class="cr"><a href="index.html" data-ru="Главная" data-en="Home">Главная</a> &rarr; <span data-ru="Контакты" data-en="Contacts">Контакты</span></div><div class="box"><h1 style="font-size:24px;color:#0b2a34;margin-bottom:14px;" data-ru="Контакты" data-en="Contacts">Контакты</h1><div style="font-size:15px;line-height:1.6;" data-ru="&lt;p&gt;&lt;b&gt;Представительство в Москве:&lt;/b&gt; +7 495 297-09-87&lt;/p&gt;&lt;p&gt;&lt;b&gt;WhatsApp / Telegram (24/7):&lt;/b&gt; +7 999 059-25-44&lt;/p&gt;&lt;br&gt;&lt;p&gt;&lt;b&gt;Склад и отдел закупок в Дубае (ОАЭ):&lt;/b&gt; +971 55 373 38 67 (Dubai, United Arab Emirates)&lt;/p&gt;" data-en="&lt;p&gt;&lt;b&gt;Dubai Warehouse &amp; Sourcing (UAE):&lt;/b&gt; +971 55 373 38 67 (Dubai, United Arab Emirates)&lt;/p&gt;&lt;br&gt;&lt;p&gt;&lt;b&gt;Moscow Representative Office:&lt;/b&gt; +7 495 297-09-87&lt;/p&gt;&lt;p&gt;&lt;b&gt;WhatsApp / Telegram (24/7):&lt;/b&gt; +7 999 059-25-44&lt;/p&gt;"><p><b>Представительство в Москве:</b> +7 495 297-09-87</p><p><b>WhatsApp / Telegram (24/7):</b> +7 999 059-25-44</p><br><p><b>Склад и отдел закупок в Дубае (ОАЭ):</b> +971 55 373 38 67 (Dubai, United Arab Emirates)</p></div></div></main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
+<main class="wrap">
+<div class="cr"><a href="index.html" data-ru="Главная" data-en="Home">Главная</a> &rarr; <span data-ru="Контакты" data-en="Contacts">Контакты</span></div>
+<div class="box">
+  <h1 style="font-size:26px;color:#0b2a34;" data-ru="Контакты LUX DUBAI PARTS в Дубае и Москве" data-en="LUX DUBAI PARTS Contacts — Dubai & Moscow">Контакты LUX DUBAI PARTS в Дубае и Москве</h1>
+  <div class="grid2">
+    <div class="card-i">
+      <h3 data-ru="Склад и отдел закупок в Дубае (ОАЭ)" data-en="Dubai Warehouse & Sourcing (UAE)">Склад и отдел закупок в Дубае (ОАЭ)</h3>
+      <p style="margin:8px 0;"><b>Телефон / WhatsApp:</b> <a href="tel:+971553733867">+971 55 373 38 67</a></p>
+      <p style="margin:8px 0;"><b>Адрес:</b> Al Quoz / Al Safa, Dubai, United Arab Emirates</p>
+      <p style="margin:8px 0;" data-ru="<b>Режим работы:</b> Ежедневно 09:00 – 22:00 (GST)" data-en="<b>Working Hours:</b> Daily 09:00 – 22:00 (GST)"><b>Режим работы:</b> Ежедневно 09:00 – 22:00 (GST)</p>
+    </div>
+    <div class="card-i">
+      <h3 data-ru="Представительство и логистика в Москве" data-en="Moscow Representative Office">Представительство и логистика в Москве</h3>
+      <p style="margin:8px 0;"><b>Телефон:</b> <a href="tel:+74952970987">+7 495 297-09-87</a></p>
+      <p style="margin:8px 0;"><b>WhatsApp / Telegram (24/7):</b> <a href="https://wa.me" target="_blank">+7 999 059-25-44</a></p>
+      <p style="margin:8px 0;" data-ru="<b>Выдача грузов:</b> Москва (NSC CARGO) и отправка по всей РФ" data-en="<b>Dispatch:</b> Moscow hub & nationwide delivery"><b>Выдача грузов:</b> Москва (NSC CARGO) и отправка по всей РФ</p>
+    </div>
+  </div>
+  <div class="calc">
+    <h3 style="color:#0b2a34;margin-bottom:8px;" data-ru="Быстрая обратная связь" data-en="Quick Inquiry Form">Быстрая обратная связь</h3>
+    <div class="grid2">
+      <input id="kName" class="fld" placeholder="Ваше имя / Your Name"/>
+      <input id="kMsg" class="fld" placeholder="Какая деталь интересует / Part or VIN"/>
+    </div>
+    <button class="btn-s" onclick="sendCnt()" data-ru="Написать в WhatsApp" data-en="Send via WhatsApp">Написать в WhatsApp</button>
+    <a class="btn-s btn-tg" href="https://t.me" target="_blank" data-ru="Открыть Telegram" data-en="Open Telegram">Открыть Telegram</a>
+  </div>
+</div>
+<script>
+function sendCnt(){
+  const n=document.getElementById('kName').value, m=document.getElementById('kMsg').value;
+  window.open('https://wa.me?text='+encodeURIComponent('Запрос с сайта от '+n+': '+m),'_blank');
+}
+</script>
+</main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
   <span class="pay-badge" style="background:#ffcc00;border-color:#d40511;padding:4px 14px"><img src="logos/dhl.svg" alt="DHL" style="height:22px"></span>
   <span class="pay-badge" style="padding:4px 14px"><img src="logos/fedex.svg" alt="FedEx" style="height:22px"></span>
