@@ -225,4 +225,30 @@ function openMsg(type){
   window.open(url, '_blank');
 }
 </script>
+<script>
+function goMsg(ch){
+  const ru = (localStorage.getItem('ldp_lang') || 'ru') === 'ru';
+  const ph = ru ? '79990592544' : '971553733867';
+  let text = 'Запрос с сайта luxdubaiparts.com';
+  if(document.getElementById('cType')){
+    text = (ru ? 'Расчёт доставки luxdubaiparts.com: ' : 'Shipping quote luxdubaiparts.com: ') + document.getElementById('cType').selectedOptions[0].text + ', город: ' + document.getElementById('cCity').value;
+  } else if(document.getElementById('wName')){
+    text = 'Опт/VIN заявка luxdubaiparts.com | ' + document.getElementById('wName').value + ' | ' + document.getElementById('wPhone').value + ' | ' + document.getElementById('wList').value;
+  } else if(document.getElementById('kName')){
+    text = 'Запрос с luxdubaiparts.com от ' + document.getElementById('kName').value + ': ' + document.getElementById('kMsg').value;
+  }
+  const u = ch === 'wa'
+    ? ('https://wa.me' + ph + '?text=' + encodeURIComponent(text))
+    : ('https://t.me' + encodeURIComponent('https://luxdubaiparts.com') + '&text=' + encodeURIComponent(text));
+  const a = document.createElement('a');
+  a.href = u; a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function calcShip(){
+  const w = parseInt(document.getElementById('cType').value || 15);
+  const usd = Math.round(w * 14);
+  const ru = (localStorage.getItem('ldp_lang') || 'ru') === 'ru';
+  document.getElementById('cRes').textContent = (ru ? 'Ориентировочно: ~$' : 'Estimated: ~$') + usd + ' USD (5-9 days)';
+}
+</script>
 </body></html>
