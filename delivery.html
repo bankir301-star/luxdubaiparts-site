@@ -178,7 +178,7 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div style="display:flex;flex-direction:column;justify-content:center;">
         <div id="cRes" style="font-size:22px;font-weight:800;color:#0b2a34;margin-bottom:12px;">Ориентировочно: ~$210 USD (5–8 дней)</div>
-        <button class="btn-s" onclick="sendCalc()" data-ru="Отправить расчёт в WhatsApp" data-en="Send Quote to WhatsApp">Отправить расчёт в WhatsApp</button>
+        <div><a id="waDelLink" class="btn-s" href="https://wa.me" target="_blank" onclick="updDel()" data-ru="Отправить расчёт в WhatsApp" data-en="Send Quote to WhatsApp">Отправить расчёт в WhatsApp</a><a id="tgDelLink" class="btn-s btn-tg" href="tg://resolve?phone=79990592544" onclick="updDel()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a></div>
       </div>
     </div>
   </div>
@@ -189,7 +189,7 @@ function calcShip(){
   const usd = Math.round(w * 14);
   document.getElementById('cRes').textContent = (lang==='ru'?'Ориентировочно: ~$':'Estimated: ~$') + usd + ' USD (5–9 days)';
 }
-function sendCalc(){
+function updDel(){const t=document.getElementById('cType').selectedOptions[0].text,c=document.getElementById('cCity').value,ph=(typeof lang!=='undefined'&&lang==='en')?'971553733867':'79990592544',msg=encodeURIComponent('Расчёт доставки luxdubaiparts.com: '+t+', город: '+c);document.getElementById('waDelLink').href='https://wa.me;}function sendCalc(){updDel();
   const t = document.getElementById('cType').selectedOptions[0].text;
   const c = document.getElementById('cCity').value;
   const msg = encodeURIComponent('Здравствуйте! Нужен точный расчёт доставки с luxdubaiparts.com: ' + t + ', город: ' + c);

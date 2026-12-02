@@ -165,13 +165,13 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div>
         <textarea id="wList" class="fld" rows="3" placeholder="Укажите VIN или список нужных OEM-номеров..."></textarea>
-        <button class="btn-s" onclick="sendWh()" data-ru="Отправить заявку в WhatsApp" data-en="Send B2B Request via WhatsApp">Отправить заявку в WhatsApp</button>
+        <div><a id="waWhLink" class="btn-s" href="https://wa.me" target="_blank" onclick="updWh()" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</a><a id="tgWhLink" class="btn-s btn-tg" href="tg://resolve?phone=79990592544" onclick="updWh()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a></div>
       </div>
     </div>
   </div>
 </div>
 <script>
-function sendWh(){
+function updWh(){const n=document.getElementById('wName').value,p=document.getElementById('wPhone').value,l=document.getElementById('wList').value,ph=(typeof lang!=='undefined'&&lang==='en')?'971553733867':'79990592544',msg=encodeURIComponent('Опт/VIN заявка luxdubaiparts.com | Компания: '+n+' | Контакт: '+p+' | Запрос: '+l);document.getElementById('waWhLink').href='https://wa.me;}function sendWh(){updWh();
   const n=document.getElementById('wName').value, p=document.getElementById('wPhone').value, l=document.getElementById('wList').value;
   const msg=encodeURIComponent('Оптовая заявка с luxdubaiparts.com:
 Компания: '+n+'

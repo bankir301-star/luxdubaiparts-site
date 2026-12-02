@@ -171,12 +171,12 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       <input id="kName" class="fld" placeholder="Ваше имя / Your Name"/>
       <input id="kMsg" class="fld" placeholder="Какая деталь интересует / Part or VIN"/>
     </div>
-    <button class="btn-s" onclick="sendCnt()" data-ru="Написать в WhatsApp" data-en="Send via WhatsApp">Написать в WhatsApp</button>
-    <a class="btn-s btn-tg" href="https://t.me" target="_blank" data-ru="Открыть Telegram" data-en="Open Telegram">Открыть Telegram</a>
+    <a id="waCntLink" class="btn-s" href="https://wa.me" target="_blank" onclick="updCnt()" data-ru="Написать в WhatsApp" data-en="Send via WhatsApp">Написать в WhatsApp</a>
+    <a class="btn-s btn-tg" id="tgCntLink" href="tg://resolve?phone=79990592544" onclick="updCnt()" data-ru="Открыть Telegram" data-en="Open Telegram">Открыть Telegram</a>
   </div>
 </div>
 <script>
-function sendCnt(){
+function updCnt(){const n=document.getElementById('kName').value,m=document.getElementById('kMsg').value,ph=(typeof lang!=='undefined'&&lang==='en')?'971553733867':'79990592544',msg=encodeURIComponent('Запрос с сайта от '+n+': '+m);document.getElementById('waCntLink').href='https://wa.me;}function sendCnt(){updCnt();
   const n=document.getElementById('kName').value, m=document.getElementById('kMsg').value;
   window.open('https://wa.me?text='+encodeURIComponent('Запрос с сайта от '+n+': '+m),'_blank');
 }
