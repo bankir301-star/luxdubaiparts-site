@@ -143,7 +143,12 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 .tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;}
 .tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid #d9ecee;text-align:left;}
 .tbl th{background:#e7f5f7;color:#0b3b44;}
-</style></head><body>
+</style><style>
+.ldp-btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px;}
+.ldp-btn-row .btn-s{display:inline-flex;align-items:center;justify-content:center;width:auto !important;min-width:190px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:13.5px;text-decoration:none;margin:0 !important;transition:transform .15s,box-shadow .15s;}
+.ldp-btn-row .btn-s:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(0,0,0,.12);}
+</style>
+</head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
 <header><div class="nav"><a href="index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
 <div class="quick-bar"><a class="q-pill act" href="delivery.html" id="navDel" data-ru="Доставка и оплата" data-en="Delivery & Payment">Доставка и оплата</a><a class="q-pill" href="wholesale.html" id="navWh" data-ru="Опт и СТО" data-en="Wholesale & B2B">Опт и СТО</a><a class="q-pill" href="contacts.html" id="navCnt" data-ru="Контакты" data-en="Contacts">Контакты</a></div>
@@ -178,8 +183,7 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       </div>
       <div style="display:flex;flex-direction:column;justify-content:center;">
         <div id="cRes" style="font-size:22px;font-weight:800;color:#0b2a34;margin-bottom:12px;">Ориентировочно: ~$210 USD (5–8 дней)</div>
-        <a id="directWaBtn" class="btn-s" href="https://wa.me/79990592544?text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</a>
-          <a id="directTgBtn" class="btn-s btn-tg" href="https://t.me/share/url?url=https%3A%2F%2Fluxdubaiparts.com&text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a>
+        <div class="ldp-btn-row"><a id="directWaBtn" class="btn-s" href="https://wa.me/79990592544?text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</a><a id="directTgBtn" class="btn-s btn-tg" href="https://t.me/share/url?url=https%3A%2F%2Fluxdubaiparts.com&text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a></div>
       </div>
     </div>
   </div>
