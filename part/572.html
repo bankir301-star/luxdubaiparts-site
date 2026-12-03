@@ -173,9 +173,7 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
 
 </head><body>
 <div class="uae-banner"><div class="uae-red"></div><div class="uae-stripes"><div class="uae-green"></div><div class="uae-white"></div><div class="uae-black"></div></div></div>
-<header><div class="nav"><a href="../index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"><a href="tel:+74952970987">+7 495 297-09-87</a> <a href="https://wa.me" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="https://wa.me" target="_blank">Дубай: +971 55 373 38 67</a></div><button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / USD</button></div></header>
-<div class="quick-bar"><a class="q-pill" href="../delivery.html" id="navDel">Доставка и оплата</a><a class="q-pill" href="../wholesale.html" id="navWh">Опт и СТО</a><a class="q-pill" href="../contacts.html" id="navCnt">Контакты</a></div>
-<main class="wrap"><div class="cr"><a href="../index.html" data-ru="Главная" data-en="Home">Главная</a> &rarr; <a href="../brand/lamborghini.html">Lamborghini</a> &rarr; <span>Instrument Trim для All Lamborghini Gallardo</span></div><div class="box pg"><div><img id="mp" class="mimg" src="https://raw.githubusercontent.com/bankir301-star/avto-parts/main/scuderia_392_1.jpg" alt="Instrument Trim для All Lamborghini Gallardo"/><div class="th"><img src="https://raw.githubusercontent.com/bankir301-star/avto-parts/main/scuderia_392_1.jpg" class="on" onclick="document.getElementById('mp').src=this.src;document.querySelectorAll('.th img').forEach(x=>x.classList.remove('on'));this.classList.add('on')"><img src="https://raw.githubusercontent.com/bankir301-star/avto-parts/main/scuderia_392_2.jpg" class="" onclick="document.getElementById('mp').src=this.src;document.querySelectorAll('.th img').forEach(x=>x.classList.remove('on'));this.classList.add('on')"></div></div><div><div><span class="bdg">Lamborghini</span><span class="bdg">OEM: По запросу</span><span class="bdg" data-ru="Б/у" data-en="Used">Б/у</span></div><h1 style="font-size:24px;margin-bottom:8px;color:#0b2a34;" data-ru="Instrument Trim для All Lamborghini Gallardo" data-en="Instrument Trim for All Lamborghini Gallardo">Instrument Trim для All Lamborghini Gallardo</h1><p style="color:#4d6e78;font-size:14px;">Instrument Trim for All Lamborghini Gallardo</p><div class="pbox"><div class="prub" data-ru="149,400 ₽" data-en="$1,822 USD">149,400 ₽</div><div class="pusd" data-ru="≈ $1,822 USD (склад Дубай, ОАЭ)" data-en="≈ 149,400 RUB (Dubai Stock, UAE)">≈ $1,822 USD (склад Дубай, ОАЭ)</div></div><button class="pbtn b1" data-ru="+ В заказ" data-en="+ Add to Order" onclick="let c=JSON.parse(localStorage.getItem('ldp_cart')||'[]');if(!c.includes(572))c.push(572);localStorage.setItem('ldp_cart',JSON.stringify(c));alert('Added / Добавлено!')">+ В заказ</button><a class="pbtn b2" data-ru="Заказать в WhatsApp" data-en="Order via WhatsApp" href="https://wa.meЗдравствуйте! Интересует Instrument Trim для All Lamborghini Gallardo (OEM: По запросу, ID: 572) с luxdubaiparts.com" target="_blank">Заказать в WhatsApp</a><a class="pbtn b3" data-ru="Написать в Telegram" data-en="Message on Telegram" href="https://t.me" target="_blank">Написать в Telegram</a><table class="sp"><tr><td data-ru="OEM артикул" data-en="OEM Number">OEM артикул</td><td><b>По запросу</b></td></tr><tr><td data-ru="Марка" data-en="Brand">Марка</td><td>Lamborghini</td></tr><tr><td data-ru="Доставка" data-en="Delivery">Доставка</td><td data-ru="Дубай &rarr; РФ / Мир (5–9 дней, NSC CARGO)" data-en="Dubai &rarr; Worldwide (5–9 days, Air Cargo)">Дубай &rarr; РФ / Мир (5–9 дней, NSC CARGO)</td></tr><tr><td data-ru="Оплата и гарантия" data-en="Payment & Safety">Оплата и гарантия</td><td data-ru="Безопасная оплата, видеоотчёт перед отправкой" data-en="Escrow safe payment, live video inspection">Безопасная оплата, видеоотчёт перед отправкой</td></tr></table></div></div></main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
+<header><div class="nav"><a href="../index.html" class="logo" onclick="goHome(event)">LUX <span>DUBAI</span> PARTS</a><div class="contacts" id="topContacts"><a href="tel:+74952970987">+7 495 297-09-87</a> <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;"><button id="addCartBtn" type="button" onclick="addPartToCart(572,'Instrument Trim для All Lamborghini Gallardo','Instrument Trim All Lamborghini Gallardo',149400,1822,'https://raw.githubusercontent.com/bankir301-star/avto-parts/main/scuderia_392_1.jpg')" style="padding:12px 18px;border-radius:11px;border:none;background:#e02424;color:#fff;font-weight:800;font-size:14px;cursor:pointer;" data-ru="🛒 Добавить в корзину" data-en="🛒 Add to Cart">🛒 Добавить в корзину</button><button type="button" onclick="goMsg('wa')" style="padding:12px 18px;border-radius:11px;border:none;background:#1faa59;color:#fff;font-weight:800;font-size:14px;cursor:pointer;" data-ru="Заказать в WhatsApp" data-en="Order via WhatsApp">Заказать в WhatsApp</button><button type="button" onclick="goMsg('tg')" style="padding:12px 18px;border-radius:11px;border:none;background:#1d8ec8;color:#fff;font-weight:800;font-size:14px;cursor:pointer;" data-ru="Написать в Telegram" data-en="Message on Telegram">Написать в Telegram</button></div><table class="sp"><tr><td data-ru="OEM артикул" data-en="OEM Number">OEM артикул</td><td><b>По запросу</b></td></tr><tr><td data-ru="Марка" data-en="Brand">Марка</td><td>Lamborghini</td></tr><tr><td data-ru="Доставка" data-en="Delivery">Доставка</td><td data-ru="Дубай &rarr; РФ / Мир (5–9 дней, NSC CARGO)" data-en="Dubai &rarr; Worldwide (5–9 days, Air Cargo)">Дубай &rarr; РФ / Мир (5–9 дней, NSC CARGO)</td></tr><tr><td data-ru="Оплата и гарантия" data-en="Payment & Safety">Оплата и гарантия</td><td data-ru="Безопасная оплата, видеоотчёт перед отправкой" data-en="Escrow safe payment, live video inspection">Безопасная оплата, видеоотчёт перед отправкой</td></tr></table></div></div></main><footer class="beach-footer"><div class="footer-inner"><div><a href="./" class="logo" onclick="goHome(event)" style="margin-bottom:6px">LUX <span>DUBAI</span> PARTS</a><div id="footerNote" style="font-size:13px;margin-top:4px;opacity:.85"></div></div><div class="footer-contacts" id="bottomContacts"></div></div>
 <div class="trust-strip" style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(12,82,97,.18);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center">
   <span class="pay-badge" style="background:#ffcc00;border-color:#d40511;padding:4px 14px"><img src="../logos/dhl.svg" alt="DHL" style="height:22px"></span>
   <span class="pay-badge" style="padding:4px 14px"><img src="../logos/fedex.svg" alt="FedEx" style="height:22px"></span>
@@ -186,4 +184,95 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   <span class="pay-badge" style="padding:4px 14px"><img src="../logos/tether.svg" alt="USDT" style="height:22px"></span>
   <span class="pay-badge" style="padding:4px 14px"><img src="../logos/bitcoin.svg" alt="Bitcoin" style="height:22px"></span>
 </div>
-</footer><section style="max-width:1180px;margin:24px auto;padding:16px 20px;background:rgba(255,255,255,0.85);border-radius:14px;border:1px solid #cde6ec;"><div style="font-weight:700;font-size:14px;margin-bottom:8px;color:#0f242c;">Каталог по маркам (прямые страницы разделов):</div><a href="../brand/aston-martin.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Aston Martin</a> <a href="../brand/audi.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Audi</a> <a href="../brand/bbs.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bbs</a> <a href="../brand/bentley.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bentley</a> <a href="../brand/bmw.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bmw</a> <a href="../brand/ferrari.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Ferrari</a> <a href="../brand/lamborghini.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Lamborghini</a> <a href="../brand/land-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Land Rover</a> <a href="../brand/maserati.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Maserati</a> <a href="../brand/mclaren.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mclaren</a> <a href="../brand/mercedes-benz.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mercedes Benz</a> <a href="../brand/porsche.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Porsche</a> <a href="../brand/range-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Range Rover</a> <a href="../brand/rolls-royce.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Rolls Royce</a></section><script>let lang=localStorage.getItem("ldp_lang")||"ru";function applyLang(){const ru=lang==="ru",lb=document.getElementById("langBtn");if(lb)lb.textContent=ru?"EN / USD":"RU / RUB";const nd=document.getElementById("navDel"),nw=document.getElementById("navWh"),nc=document.getElementById("navCnt");if(nd){nd.textContent=ru?"Доставка и оплата":"Delivery & Payment";nw.textContent=ru?"Опт и СТО":"Wholesale & B2B";nc.textContent=ru?"Контакты":"Contacts";}const c=ru?'<a href="tel:+74952970987">+7 495 297-09-87</a> <a href="https://wa.me" target="_blank">WhatsApp: +7 999 059-25-44</a> <a href="https://wa.me" target="_blank">Дубай: +971 55 373 38 67</a>':'<a href="tel:+971553733867">+971 55 373 38 67</a> <a href="https://wa.me" target="_blank">WhatsApp UAE: +971 55 373 38 67</a> <a href="https://wa.me" target="_blank">Russia: +7 999 059-25-44</a>';const tc=document.getElementById("topContacts"),fc=document.getElementById("footerContacts"),ft=document.getElementById("footerText");if(tc)tc.innerHTML=c;if(fc)fc.innerHTML=c;if(ft)ft.textContent=ru?"Прямые поставки люксовых автозапчастей из ОАЭ по всему миру • Dubai, UAE":"Direct Worldwide Supply of Luxury & Supercar Auto Parts • Dubai, UAE";document.querySelectorAll("[data-ru]").forEach(e=>{e.innerHTML=e.getAttribute(ru?"data-ru":"data-en")});}function toggleLang(){lang=lang==="ru"?"en":"ru";localStorage.setItem("ldp_lang",lang);applyLang();}document.addEventListener("DOMContentLoaded",applyLang);</script></body></html>
+</footer><section style="max-width:1180px;margin:24px auto;padding:16px 20px;background:rgba(255,255,255,0.85);border-radius:14px;border:1px solid #cde6ec;"><div style="font-weight:700;font-size:14px;margin-bottom:8px;color:#0f242c;">Каталог по маркам (прямые страницы разделов):</div><a href="../brand/aston-martin.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Aston Martin</a> <a href="../brand/audi.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Audi</a> <a href="../brand/bbs.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bbs</a> <a href="../brand/bentley.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bentley</a> <a href="../brand/bmw.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bmw</a> <a href="../brand/ferrari.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Ferrari</a> <a href="../brand/lamborghini.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Lamborghini</a> <a href="../brand/land-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Land Rover</a> <a href="../brand/maserati.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Maserati</a> <a href="../brand/mclaren.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mclaren</a> <a href="../brand/mercedes-benz.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mercedes Benz</a> <a href="../brand/porsche.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Porsche</a> <a href="../brand/range-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Range Rover</a> <a href="../brand/rolls-royce.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Rolls Royce</a></section><script>
+const H_PROTO = String.fromCharCode(104,116,116,112,115,58,47,47);
+let curLang = localStorage.getItem('ldp_lang') || 'ru';
+
+function applyPageLang(){
+  const ru = (curLang === 'ru');
+  const lb = document.getElementById('langBtn') || document.querySelector('.lang');
+  if(lb) lb.textContent = ru ? 'EN / USD' : 'RU / RUB';
+  document.querySelectorAll('[data-ru]').forEach(el => {
+    const val = ru ? el.getAttribute('data-ru') : el.getAttribute('data-en');
+    if(val !== null) el.innerHTML = val;
+  });
+  if(typeof calcShip === 'function') calcShip();
+}
+
+function toggleLang(){
+  curLang = (curLang === 'ru') ? 'en' : 'ru';
+  localStorage.setItem('ldp_lang', curLang);
+  applyPageLang();
+}
+
+function calcShip(){
+  const sel = document.getElementById('cType');
+  const res = document.getElementById('cRes');
+  if(!sel || !res) return;
+  const w = parseInt(sel.value || '15', 10);
+  const usd = Math.round(w * 14);
+  const ru = (curLang === 'ru');
+  res.textContent = (ru ? 'Ориентировочно: ~$' : 'Estimated: ~$') + usd + (ru ? ' USD (5–8 дней)' : ' USD (5–8 days)');
+}
+
+function goMsg(ch){
+  const ru = (curLang === 'ru');
+  const ph = ru ? '79990592544' : '971553733867';
+  let text = ru ? 'Здравствуйте! Запрос с сайта luxdubaiparts.com' : 'Hello! Inquiry from luxdubaiparts.com';
+
+  if(document.getElementById('cType')){
+    const t = document.getElementById('cType').selectedOptions[0].text;
+    const c = document.getElementById('cCity') ? document.getElementById('cCity').value : '';
+    text = (ru ? 'Расчёт доставки luxdubaiparts.com: ' : 'Shipping quote luxdubaiparts.com: ') + t + ', ' + c;
+  } else if(document.getElementById('wName')){
+    const n = document.getElementById('wName').value;
+    const p = document.getElementById('wPhone').value;
+    const l = document.getElementById('wList').value;
+    text = 'B2B / VIN luxdubaiparts.com | ' + n + ' | ' + p + ' | ' + l;
+  } else if(document.getElementById('kName')){
+    const n = document.getElementById('kName').value;
+    const m = document.getElementById('kMsg').value;
+    text = (ru ? 'Вопрос с сайта от ' : 'Message from ') + n + ': ' + m;
+  } else {
+    const h1 = document.querySelector('h1');
+    const pr = document.querySelector('.prub');
+    const pName = h1 ? h1.textContent.trim() : document.title;
+    const pPrice = pr ? pr.textContent.trim() : '';
+    text = (ru ? 'Здравствуйте! Интересует запчасть с luxdubaiparts.com: ' : 'Hello! Interested in part from luxdubaiparts.com: ') + pName + (pPrice ? ' (' + pPrice + ')' : '');
+  }
+
+  const targetUrl = (ch === 'wa')
+    ? (H_PROTO + 'wa.me/' + ph + '?text=' + encodeURIComponent(text))
+    : (H_PROTO + 't.me/share/url?url=' + encodeURIComponent(H_PROTO + 'luxdubaiparts.com') + '&text=' + encodeURIComponent(text));
+
+  const a = document.createElement('a');
+  a.href = targetUrl;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+
+function addPartToCart(id, titleRu, titleEn, rub, usd, img){
+  let cart = [];
+  try { cart = JSON.parse(localStorage.getItem('ldp_cart') || '[]'); } catch(e) { cart = []; }
+  const found = cart.find(x => String(x.id) === String(id));
+  if(found){ found.qty = (found.qty || 1) + 1; }
+  else { cart.push({id: id, t_ru: titleRu, t_en: titleEn, rub: rub, usd: usd, img: img, qty: 1}); }
+  localStorage.setItem('ldp_cart', JSON.stringify(cart));
+  const ru = (curLang === 'ru');
+  const btn = document.getElementById('addCartBtn');
+  if(btn){
+    const oldTxt = btn.innerHTML;
+    btn.style.background = '#17803d';
+    btn.style.color = '#fff';
+    btn.innerHTML = ru ? '✓ Добавлено в корзину (' + cart.reduce((s,i)=>s+(i.qty||1),0) + ')' : '✓ Added to Cart (' + cart.reduce((s,i)=>s+(i.qty||1),0) + ')';
+    setTimeout(() => { btn.style.background = ''; btn.style.color = ''; btn.innerHTML = oldTxt; }, 1800);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', applyPageLang);
+applyPageLang();
+</script>
+</body></html>
