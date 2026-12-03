@@ -171,8 +171,8 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       <input id="kName" class="fld" placeholder="Ваше имя / Your Name"/>
       <input id="kMsg" class="fld" placeholder="Какая деталь интересует / Part or VIN"/>
     </div>
-    <button type="button" class="btn-s" onclick="goMsg('wa')" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</button>
-    <button type="button" class="btn-s btn-tg" onclick="goMsg('tg')" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</button>
+    <a id="directWaBtn" class="btn-s" href="https://wa.me/79990592544?text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</a>
+    <a id="directTgBtn" class="btn-s btn-tg" href="https://t.me/share/url?url=https%3A%2F%2Fluxdubaiparts.com&text=Здравствуйте" target="_blank" rel="noopener noreferrer" onclick="syncLinks()" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</a>
   </div>
 </div>
 
@@ -187,9 +187,53 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
   <span class="pay-badge" style="padding:4px 14px"><img src="logos/tether.svg" alt="USDT" style="height:22px"></span>
   <span class="pay-badge" style="padding:4px 14px"><img src="logos/bitcoin.svg" alt="Bitcoin" style="height:22px"></span>
 </div>
-</footer><section style="max-width:1180px;margin:24px auto;padding:16px 20px;background:rgba(255,255,255,0.85);border-radius:14px;border:1px solid #cde6ec;"><div style="font-weight:700;font-size:14px;margin-bottom:8px;color:#0f242c;">Каталог по маркам (прямые страницы разделов):</div><a href="brand/aston-martin.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Aston Martin</a> <a href="brand/audi.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Audi</a> <a href="brand/bbs.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bbs</a> <a href="brand/bentley.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bentley</a> <a href="brand/bmw.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bmw</a> <a href="brand/ferrari.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Ferrari</a> <a href="brand/lamborghini.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Lamborghini</a> <a href="brand/land-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Land Rover</a> <a href="brand/maserati.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Maserati</a> <a href="brand/mclaren.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mclaren</a> <a href="brand/mercedes-benz.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mercedes Benz</a> <a href="brand/porsche.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Porsche</a> <a href="brand/range-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Range Rover</a> <a href="brand/rolls-royce.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Rolls Royce</a></section><script>
+</footer><section style="max-width:1180px;margin:24px auto;padding:16px 20px;background:rgba(255,255,255,0.85);border-radius:14px;border:1px solid #cde6ec;"><div style="font-weight:700;font-size:14px;margin-bottom:8px;color:#0f242c;">Каталог по маркам (прямые страницы разделов):</div><a href="brand/aston-martin.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Aston Martin</a> <a href="brand/audi.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Audi</a> <a href="brand/bbs.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bbs</a> <a href="brand/bentley.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bentley</a> <a href="brand/bmw.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Bmw</a> <a href="brand/ferrari.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Ferrari</a> <a href="brand/lamborghini.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Lamborghini</a> <a href="brand/land-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Land Rover</a> <a href="brand/maserati.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Maserati</a> <a href="brand/mclaren.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mclaren</a> <a href="brand/mercedes-benz.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Mercedes Benz</a> <a href="brand/porsche.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Porsche</a> <a href="brand/range-rover.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Range Rover</a> <a href="brand/rolls-royce.html" style="color:#0c6e82;margin:0 8px 6px 0;display:inline-block;font-size:13px;">Rolls Royce</a></section>
+<script>
 const H_PROTO = String.fromCharCode(104,116,116,112,115,58,47,47);
 let curLang = localStorage.getItem('ldp_lang') || 'ru';
+
+function syncLinks(){
+  const ru = (curLang === 'ru');
+  const ph = ru ? '79990592544' : '971553733867';
+  let text = ru ? 'Здравствуйте! Запрос с сайта luxdubaiparts.com' : 'Hello! Inquiry from luxdubaiparts.com';
+
+  const cType = document.getElementById('cType');
+  const wName = document.getElementById('wName');
+  const kName = document.getElementById('kName');
+
+  if(cType){
+    const opt = cType.options[cType.selectedIndex];
+    const t = opt ? opt.text : '';
+    const c = document.getElementById('cCity') ? document.getElementById('cCity').value : '';
+    text = (ru ? 'Расчёт доставки luxdubaiparts.com: ' : 'Shipping quote luxdubaiparts.com: ') + t + (c ? ', ' + c : '');
+  } else if(wName){
+    const n = wName.value || '';
+    const p = document.getElementById('wPhone') ? document.getElementById('wPhone').value : '';
+    const l = document.getElementById('wList') ? document.getElementById('wList').value : '';
+    text = 'B2B / VIN luxdubaiparts.com | ' + n + ' | ' + p + ' | ' + l;
+  } else if(kName){
+    const n = kName.value || '';
+    const m = document.getElementById('kMsg') ? document.getElementById('kMsg').value : '';
+    text = (ru ? 'Вопрос с сайта от ' : 'Message from ') + n + ': ' + m;
+  }
+
+  const wa = document.getElementById('directWaBtn');
+  const tg = document.getElementById('directTgBtn');
+  if(wa) wa.href = H_PROTO + 'wa.me/' + ph + '?text=' + encodeURIComponent(text);
+  if(tg) tg.href = H_PROTO + 't.me/share/url?url=' + encodeURIComponent(H_PROTO + 'luxdubaiparts.com') + '&text=' + encodeURIComponent(text);
+}
+
+function calcShip(){
+  const sel = document.getElementById('cType');
+  const res = document.getElementById('cRes');
+  if(sel && res){
+    const w = parseInt(sel.value || '15', 10);
+    const usd = Math.round(w * 14);
+    const ru = (curLang === 'ru');
+    res.textContent = (ru ? 'Ориентировочно: ~$' : 'Estimated: ~$') + usd + (ru ? ' USD (5–8 дней)' : ' USD (5–8 days)');
+  }
+  syncLinks();
+}
 
 function applyPageLang(){
   const ru = (curLang === 'ru');
@@ -202,7 +246,7 @@ function applyPageLang(){
   document.querySelectorAll('[data-ru-ph]').forEach(el => {
     el.placeholder = ru ? el.getAttribute('data-ru-ph') : el.getAttribute('data-en-ph');
   });
-  if(typeof calcShip === 'function') calcShip();
+  calcShip();
 }
 
 function toggleLang(){
@@ -211,37 +255,8 @@ function toggleLang(){
   applyPageLang();
 }
 
-function calcShip(){
-  const sel = document.getElementById('cType');
-  const res = document.getElementById('cRes');
-  if(!sel || !res) return;
-  const w = parseInt(sel.value || '15', 10);
-  const usd = Math.round(w * 14);
-  const ru = (curLang === 'ru');
-  res.textContent = (ru ? 'Ориентировочно: ~$' : 'Estimated: ~$') + usd + (ru ? ' USD (5–8 дней)' : ' USD (5–8 days)');
-}
-
-function goMsg(ch){
-  const ru = (curLang === 'ru');
-  const ph = ru ? '79990592544' : '971553733867';
-  let text = ru ? 'Здравствуйте! Запрос с сайта luxdubaiparts.com' : 'Hello! Inquiry from luxdubaiparts.com';
-  if(document.getElementById('cType')){
-    const t = document.getElementById('cType').selectedOptions[0].text;
-    const c = document.getElementById('cCity') ? document.getElementById('cCity').value : '';
-    text = (ru ? 'Расчёт доставки luxdubaiparts.com: ' : 'Shipping quote luxdubaiparts.com: ') + t + ', ' + c;
-  } else if(document.getElementById('wName')){
-    text = 'B2B / VIN luxdubaiparts.com | ' + document.getElementById('wName').value + ' | ' + document.getElementById('wPhone').value + ' | ' + document.getElementById('wList').value;
-  } else if(document.getElementById('kName')){
-    text = (ru ? 'Вопрос с сайта от ' : 'Message from ') + document.getElementById('kName').value + ': ' + document.getElementById('kMsg').value;
-  }
-  const targetUrl = (ch === 'wa')
-    ? (H_PROTO + 'wa.me/' + ph + '?text=' + encodeURIComponent(text))
-    : (H_PROTO + 't.me/share/url?url=' + encodeURIComponent(H_PROTO + 'luxdubaiparts.com') + '&text=' + encodeURIComponent(text));
-  const a = document.createElement('a');
-  a.href = targetUrl; a.target = '_blank'; a.rel = 'noopener noreferrer';
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-}
-
+document.addEventListener('input', syncLinks);
+document.addEventListener('change', syncLinks);
 document.addEventListener('DOMContentLoaded', applyPageLang);
 applyPageLang();
 </script>
