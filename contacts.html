@@ -171,8 +171,8 @@ header .contacts a:hover, footer .footer-contacts a:hover, .contacts a:hover, .f
       <input id="kName" class="fld" placeholder="Ваше имя / Your Name"/>
       <input id="kMsg" class="fld" placeholder="Какая деталь интересует / Part or VIN"/>
     </div>
-    <button class="btn-s" onclick="sendCnt()" data-ru="Написать в WhatsApp" data-en="Send via WhatsApp">Написать в WhatsApp</button>
-    <a class="btn-s btn-tg" href="https://t.me" target="_blank" data-ru="Открыть Telegram" data-en="Open Telegram">Открыть Telegram</a>
+    <button type="button" class="btn-s" onclick="goMsg('wa')" data-ru="Отправить в WhatsApp" data-en="Send via WhatsApp">Отправить в WhatsApp</button>
+    <button type="button" class="btn-s btn-tg" onclick="goMsg('tg')" data-ru="Отправить в Telegram" data-en="Send via Telegram">Отправить в Telegram</button>
   </div>
 </div>
 
