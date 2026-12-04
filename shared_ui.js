@@ -61,7 +61,7 @@ function fixStaticBilingual(ru){
     if(t === 'Опт и СТО' || t === 'Wholesale & B2B') a.textContent = ru ? 'Опт и СТО' : 'Wholesale & B2B';
     if(t === 'Контакты' || t === 'Contacts') a.textContent = ru ? 'Контакты' : 'Contacts';
   });
-  document.querySelectorAll('footer *').forEach(el => {
+  document.querySelectorAll('body *').forEach(el => {
     if(el.children.length === 0){
       const t = el.textContent.trim();
       if(t.startsWith('Каталог по маркам') || t === 'Catalog by Brand'){
@@ -69,24 +69,7 @@ function fixStaticBilingual(ru){
       }
     }
   });
-  const fsub = document.querySelector('.f-sub, .footer-sub, .f-tag');
-  const txtRu = 'Прямые поставки люксовых автозапчастей из ОАЭ по всему миру • Dubai, UAE';
-  const txtEn = 'Direct supply of luxury auto parts from UAE worldwide • Dubai, UAE';
-  if(fsub){ fsub.textContent = ru ? txtRu : txtEn; }
-  else {
-    const f = document.querySelector('footer');
-    if(f && !document.getElementById('ldpFooterTag')){
-      const d = document.createElement('div');
-      d.id = 'ldpFooterTag';
-      d.style.cssText = 'font-size:13px;font-weight:700;color:#2c3e44;margin-top:8px;';
-      d.textContent = ru ? txtRu : txtEn;
-      const logoBox = f.querySelector('a, .logo, .f-logo');
-      if(logoBox && logoBox.parentElement) logoBox.parentElement.appendChild(d);
-    } else if(document.getElementById('ldpFooterTag')){
-      document.getElementById('ldpFooterTag').textContent = ru ? txtRu : txtEn;
-    }
   }
-}
 
 function applyLang(){
   const ru = curLang==='ru';
