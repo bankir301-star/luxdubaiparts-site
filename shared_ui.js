@@ -53,13 +53,48 @@ function syncLinks(){
 
 function calcShip(){ const s=document.getElementById('cType'), r=document.getElementById('cRes'); if(s&&r){ const u=Math.round(parseInt(s.value||'15',10)*14); r.textContent=(curLang==='ru'?'Ориентировочно: ~$':'Estimated: ~$')+u+(curLang==='ru'?' USD (5–8 дней)':' USD (5–8 days)'); } syncLinks(); }
 
+
+function fixStaticBilingual(ru){
+  document.querySelectorAll('a').forEach(a => {
+    const t = a.textContent.trim();
+    if(t === 'Доставка и оплата' || t === 'Delivery & Payment') a.textContent = ru ? 'Доставка и оплата' : 'Delivery & Payment';
+    if(t === 'Опт и СТО' || t === 'Wholesale & B2B') a.textContent = ru ? 'Опт и СТО' : 'Wholesale & B2B';
+    if(t === 'Контакты' || t === 'Contacts') a.textContent = ru ? 'Контакты' : 'Contacts';
+  });
+  document.querySelectorAll('footer *').forEach(el => {
+    if(el.children.length === 0){
+      const t = el.textContent.trim();
+      if(t.startsWith('Каталог по маркам') || t === 'Catalog by Brand'){
+        el.textContent = ru ? 'Каталог по маркам' : 'Catalog by Brand';
+      }
+    }
+  });
+  const fsub = document.querySelector('.f-sub, .footer-sub, .f-tag');
+  const txtRu = 'Прямые поставки люксовых автозапчастей из ОАЭ по всему миру • Dubai, UAE';
+  const txtEn = 'Direct supply of luxury auto parts from UAE worldwide • Dubai, UAE';
+  if(fsub){ fsub.textContent = ru ? txtRu : txtEn; }
+  else {
+    const f = document.querySelector('footer');
+    if(f && !document.getElementById('ldpFooterTag')){
+      const d = document.createElement('div');
+      d.id = 'ldpFooterTag';
+      d.style.cssText = 'font-size:13px;font-weight:700;color:#2c3e44;margin-top:8px;';
+      d.textContent = ru ? txtRu : txtEn;
+      const logoBox = f.querySelector('a, .logo, .f-logo');
+      if(logoBox && logoBox.parentElement) logoBox.parentElement.appendChild(d);
+    } else if(document.getElementById('ldpFooterTag')){
+      document.getElementById('ldpFooterTag').textContent = ru ? txtRu : txtEn;
+    }
+  }
+}
+
 function applyLang(){
   const ru = curLang==='ru';
   document.querySelectorAll('.ph-slot').forEach(el => el.innerHTML = ru ? PH_RU : PH_EN);
   document.querySelectorAll('[data-ru]').forEach(e=>{ const v=ru?e.getAttribute('data-ru'):e.getAttribute('data-en'); if(v!==null)e.innerHTML=v; });
   document.querySelectorAll('[data-ru-ph]').forEach(e=>{ e.placeholder=ru?e.getAttribute('data-ru-ph'):e.getAttribute('data-en-ph'); });
   document.querySelectorAll('.lang,.lang-btn,#langBtn').forEach(lb=>lb.textContent=ru?'EN / USD':'RU / RUB');
-  calcShip(); saveCart(getCart());
+  fixStaticBilingual(ru); calcShip(); saveCart(getCart());
 }
 function toggleLang(){ curLang=curLang==='ru'?'en':'ru'; localStorage.setItem('ldp_lang',curLang); applyLang(); }
 document.addEventListener('input',syncLinks); document.addEventListener('change',syncLinks);
